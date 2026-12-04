@@ -272,7 +272,7 @@
     ]
   },
   "projectManagerOptions": {
-    "newProjectUrl": "https://dktk-test-projekt-manager.vms.verbis.dkfz.de/api/create-query-and-design-project",
-    "editProjectUrl": "https://dktk-test-projekt-manager.vms.verbis.dkfz.de/api/project/edit"
+    "newProjectUrl": "https://dktk-test-project-manager.vms.verbis.dkfz.de/api/create-query-and-design-project",
+    "editProjectUrl": "https://dktk-test-project-manager.vms.verbis.dkfz.de/api/project/edit"
   }
 }
