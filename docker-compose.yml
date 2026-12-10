@@ -26,17 +26,20 @@ services:
       - OAUTH2_PROXY_CLIENT_SECRET=${OAUTH_CLIENT_SECRET}
       - OAUTH2_PROXY_COOKIE_SECRET=${AUTHENTICATION_SECRET}
       - OAUTH2_PROXY_COOKIE_DOMAINS=.${GUI_HOST}
+      # Refresh before the access token (5 min) expires; expire with the Keycloak session (ssoSessionMaxLifespan 10h,
+      # as the serveros oauth2-proxy module), so the Explorer does not outlive the session the other apps rely on.
       - OAUTH2_PROXY_COOKIE_REFRESH=4m
-      - OAUTH2_PROXY_COOKIE_EXPIRE=24h
+      - OAUTH2_PROXY_COOKIE_EXPIRE=10h
       - OAUTH2_PROXY_HTTP_ADDRESS=:4180
       - OAUTH2_PROXY_REVERSE_PROXY=true
       - OAUTH2_PROXY_WHITELIST_DOMAINS=.${GUI_HOST}
       - OAUTH2_PROXY_UPSTREAMS=static://202
       - OAUTH2_PROXY_EMAIL_DOMAINS=*
       - OAUTH2_PROXY_ALLOWED_GROUPS=${ALLOWED_GROUPS}
-      # For some reason, login.verbis.dkfz.de does not have a "groups" scope but this comes automatically through a
-      # scope called microprofile-jwt. Remove the following line once we have a "groups" scope.
-      - OAUTH2_PROXY_SCOPE=openid profile email offline_access
+      # No offline_access: a first login that ends with an offline token leaves a Keycloak session that the other
+      # applications (request tool) cannot use for SSO, so they ask for the e-mail address again. The realm sends the
+      # groups claim to every client anyway.
+      - OAUTH2_PROXY_SCOPE=openid profile email
       # Pass Authorization Header and some user information to spot
       - OAUTH2_PROXY_SET_AUTHORIZATION_HEADER=true
       - OAUTH2_PROXY_SET_XAUTHREQUEST=true
