@@ -1,0 +1,924 @@
+code,text,breadcrumb
+HEMAT,Hematologic Neoplasia,HEMAT
+LYMPH,Lymphoid,HEMAT>LYMPH
+LATL,Lymphoid Atypical,HEMAT>LYMPH>LATL
+LBGN,Lymphoid Benign,HEMAT>LYMPH>LBGN
+LNM,Lymphoid Neoplasm,HEMAT>LYMPH>LNM
+BLL,B-Lymphoblastic Leukemia/Lymphoma,HEMAT>LYMPH>LNM>BLL
+BLLNOS,"B-Lymphoblastic Leukemia/Lymphoma, NOS",HEMAT>LYMPH>LNM>BLL>BLLNOS
+BLLRGA,B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities,HEMAT>LYMPH>LNM>BLL>BLLRGA
+BLLBCRABL1,B-Lymphoblastic Leukemia/Lymphoma with t(9;22)(q34.1;q11.2);BCR-ABL1,HEMAT>LYMPH>LNM>BLL>BLLRGA>BLLBCRABL1
+BLLBCRABL1L,"B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like",HEMAT>LYMPH>LNM>BLL>BLLRGA>BLLBCRABL1L
+BLLETV6RUNX1,B-Lymphoblastic Leukemia/Lymphoma with t(12;21)(p13.2;q22.1); ETV6-RUNX1,HEMAT>LYMPH>LNM>BLL>BLLRGA>BLLETV6RUNX1
+BLLHYPER,B-Lymphoblastic Leukemia/Lymphoma with Hyperdiploidy,HEMAT>LYMPH>LNM>BLL>BLLRGA>BLLHYPER
+BLLHYPO,B-Lymphoblastic Leukemia/Lymphoma with Hypodiploidy,HEMAT>LYMPH>LNM>BLL>BLLRGA>BLLHYPO
+BLLIAMP21,B-Lymphoblastic Leukemia/Lymphoma with iAMP21,HEMAT>LYMPH>LNM>BLL>BLLRGA>BLLIAMP21
+BLLIL3IGH,B-Lymphoblastic Leukemia/Lymphoma with t(5;14)(q31.1;q32.3) IL3-IGH,HEMAT>LYMPH>LNM>BLL>BLLRGA>BLLIL3IGH
+BLLKMT2A,B-Lymphoblastic Leukemia/Lymphoma with t(v;11q23.3);KMT2A Rearranged,HEMAT>LYMPH>LNM>BLL>BLLRGA>BLLKMT2A
+BLLTCF3PBX1,B-Lymphoblastic Leukemia/Lymphoma with t(1;19)(q23;p13.3);TCF3-PBX1,HEMAT>LYMPH>LNM>BLL>BLLRGA>BLLTCF3PBX1
+HL,Hodgkin Lymphoma,HEMAT>LYMPH>LNM>HL
+CHL,Classical Hodgkin Lymphoma,HEMAT>LYMPH>LNM>HL>CHL
+LDCHL,Lymphocyte-Depleted Classical Hodgkin Lymphoma,HEMAT>LYMPH>LNM>HL>CHL>LDCHL
+LRCHL,Lymphocyte-Rich Classical Hodgkin Lymphoma,HEMAT>LYMPH>LNM>HL>CHL>LRCHL
+MCCHL,Mixed Cellularity Classical Hodgkin Lymphoma,HEMAT>LYMPH>LNM>HL>CHL>MCCHL
+NSCHL,Nodular Sclerosis Classical Hodgkin Lymphoma,HEMAT>LYMPH>LNM>HL>CHL>NSCHL
+NLPHL,Nodular Lymphocyte-Predominant Hodgkin Lymphoma,HEMAT>LYMPH>LNM>HL>NLPHL
+NHL,Non-Hodgkin Lymphoma,HEMAT>LYMPH>LNM>NHL
+MBN,Mature B-Cell Neoplasms,HEMAT>LYMPH>LNM>NHL>MBN
+AHCD,Alpha Heavy-Chain Disease,HEMAT>LYMPH>LNM>NHL>MBN>AHCD
+ALKLBCL,ALK Positive Large B-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>ALKLBCL
+BCLU,"B-Cell Lymphoma, Unclassifiable, with Features Intermediate between DLBCL and Classical Hodgkin lymphoma",HEMAT>LYMPH>LNM>NHL>MBN>BCLU
+BL,Burkitt Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>BL
+BLL11Q,Burkitt-Like Lymphoma with 11q Aberration,HEMAT>LYMPH>LNM>NHL>MBN>BLL11Q
+BPLL,B-Cell Prolymphocytic Leukemia,HEMAT>LYMPH>LNM>NHL>MBN>BPLL
+CLLSLL,Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>CLLSLL
+DLBCLCI,DLBCL Associated with Chronic Inflammation,HEMAT>LYMPH>LNM>NHL>MBN>DLBCLCI
+DLBCLNOS,"Diffuse Large B-Cell Lymphoma, NOS",HEMAT>LYMPH>LNM>NHL>MBN>DLBCLNOS
+ABC,Activated B-cell Type,HEMAT>LYMPH>LNM>NHL>MBN>DLBCLNOS>ABC
+GCB,Germinal Center B-Cell Type,HEMAT>LYMPH>LNM>NHL>MBN>DLBCLNOS>GCB
+EBVDLBCLNOS,"EBV Positive DLBCL, NOS",HEMAT>LYMPH>LNM>NHL>MBN>EBVDLBCLNOS
+EBVMCU,EBV Positive Mucocutaneous Ulcer,HEMAT>LYMPH>LNM>NHL>MBN>EBVMCU
+EP,Extraosseous Plasmacytoma,HEMAT>LYMPH>LNM>NHL>MBN>EP
+FL,Follicular Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>FL
+DFL,Duodenal-Type Follicular Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>FL>DFL
+ISFN,In Situ Follicular Neoplasia,HEMAT>LYMPH>LNM>NHL>MBN>FL>ISFN
+GHCD,Gamma Heavy-Chain Disease,HEMAT>LYMPH>LNM>NHL>MBN>GHCD
+HCL,Hairy Cell Leukemia,HEMAT>LYMPH>LNM>NHL>MBN>HCL
+HGBCL,"High-Grade B-Cell Lymphoma, NOS",HEMAT>LYMPH>LNM>NHL>MBN>HGBCL
+HGBCLMYCBCL2,"High-Grade B-Cell Lymphoma, with MYC and BCL2 and/or BCL6 Rearrangements",HEMAT>LYMPH>LNM>NHL>MBN>HGBCLMYCBCL2
+HHV8DLBCL,"HHV8 Positive DLBCL, NOS",HEMAT>LYMPH>LNM>NHL>MBN>HHV8DLBCL
+IVBCL,Intravascular Large B-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>IVBCL
+LBLIRF4,Large B-Cell Lymphoma with IRF4 Rearrangement,HEMAT>LYMPH>LNM>NHL>MBN>LBLIRF4
+LPL,Lymphoplasmacytic Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>LPL
+WM,Waldenstrom Macroglobulinemia,HEMAT>LYMPH>LNM>NHL>MBN>LPL>WM
+LYG,Lymphomatoid Granulomatosis,HEMAT>LYMPH>LNM>NHL>MBN>LYG
+MCBCL,Monoclonal B-Cell Lymphocytosis,HEMAT>LYMPH>LNM>NHL>MBN>MCBCL
+MCL,Mantle Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>MCL
+ISMCL,In Situ Mantle Cell Neoplasia,HEMAT>LYMPH>LNM>NHL>MBN>MCL>ISMCL
+MGUS,Monoclonal Gammopathy of Undetermined Significance,HEMAT>LYMPH>LNM>NHL>MBN>MGUS
+MGUSIGA,IgA,HEMAT>LYMPH>LNM>NHL>MBN>MGUS>MGUSIGA
+MGUSIGG,IgG,HEMAT>LYMPH>LNM>NHL>MBN>MGUS>MGUSIGG
+MGUSIGM,IgM,HEMAT>LYMPH>LNM>NHL>MBN>MGUS>MGUSIGM
+MHCD,Mu Heavy-Chain Disease,HEMAT>LYMPH>LNM>NHL>MBN>MHCD
+MIDD,Monoclonal Immunoglobulin Deposition Diseases,HEMAT>LYMPH>LNM>NHL>MBN>MIDD
+MIDDA,Amyloidosis,HEMAT>LYMPH>LNM>NHL>MBN>MIDD>MIDDA
+MIDDO,"Monoclonal Immunoglobulin Deposition Diseases, Other",HEMAT>LYMPH>LNM>NHL>MBN>MIDD>MIDDO
+MZL,Marginal Zone Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>MZL
+EMALT,Extranodal Marginal Zone Lymphoma of Mucosa-Associated Lymphoid Tissue,HEMAT>LYMPH>LNM>NHL>MBN>MZL>EMALT
+NMZL,Nodal Marginal Zone Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>MZL>NMZL
+SMZL,Splenic Marginal Zone Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>MZL>SMZL
+PCFCL,Primary Cutaneous Follicle Center Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>PCFCL
+PCLBCLLT,"Primary Cutaneous DLBCL, Leg Type",HEMAT>LYMPH>LNM>NHL>MBN>PCLBCLLT
+PCM,Plasma Cell Myeloma,HEMAT>LYMPH>LNM>NHL>MBN>PCM
+PCNSL,Primary DLBCL of the central nervous system,HEMAT>LYMPH>LNM>NHL>MBN>PCNSL
+PEL,Primary Effusion Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>PEL
+PLBL,Plasmablastic Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>PLBL
+PMBL,Primary Mediastinal,HEMAT>LYMPH>LNM>NHL>MBN>PMBL
+PTFL,Pediatric-Type Follicular Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>PTFL
+SBLU,"Splenic B-Cell Lymphoma/Leukemia, Unclassifiable",HEMAT>LYMPH>LNM>NHL>MBN>SBLU
+HCL-V,Hairy Cell Leukemia-Variant,HEMAT>LYMPH>LNM>NHL>MBN>SBLU>HCL-V
+SDRPL,Splenic Diffuse Red Pulp Small B-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>SBLU>SDRPL
+SPB,Solitary Plasmacytoma of Bone,HEMAT>LYMPH>LNM>NHL>MBN>SPB
+THRLBCL,T-Cell/Histiocyte-Rich Large B-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MBN>THRLBCL
+MTNN,Mature T and NK Neoplasms,HEMAT>LYMPH>LNM>NHL>MTNN
+AITL,Angioimmunoblastic T-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>AITL
+ALCL,Anaplastic Large Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>ALCL
+ALCLALKN,Anaplastic Large-Cell Lymphoma ALK Negative,HEMAT>LYMPH>LNM>NHL>MTNN>ALCL>ALCLALKN
+ALCLALKP,Anaplastic Large-Cell Lymphoma ALK Positive,HEMAT>LYMPH>LNM>NHL>MTNN>ALCL>ALCLALKP
+BIALCL,Breast Implant-Associated Anaplastic Large-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>ALCL>BIALCL
+ANKL,Aggressive NK-Cell Leukemia,HEMAT>LYMPH>LNM>NHL>MTNN>ANKL
+ATLL,Adult T-Cell Leukemia/Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>ATLL
+CLPDNK,Chronic Lymphoproliferative Disorder of NK Cells,HEMAT>LYMPH>LNM>NHL>MTNN>CLPDNK
+EATL,Enteropathy-Associated T-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>EATL
+ENKL,"Extranodal NK-/T-Cell Lymphoma, Nasal Type",HEMAT>LYMPH>LNM>NHL>MTNN>ENKL
+FTCL,Follicular T-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>FTCL
+HSTCL,Hepatosplenic T-cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>HSTCL
+HVLL,Hydroa Vacciniforme Like Lymphoproliferative Disorder,HEMAT>LYMPH>LNM>NHL>MTNN>HVLL
+ITLPDGI,Indolent T-Cell Lymphoproliferative Disorder of the GI Tract,HEMAT>LYMPH>LNM>NHL>MTNN>ITLPDGI
+MEITL,Monomorphic Epitheliotropic Intestinal T-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>MEITL
+MYCF,Mycosis Fungoides,HEMAT>LYMPH>LNM>NHL>MTNN>MYCF
+NPTLTFH,Nodal Peripheral T-Cell Lymphoma with TFH Phenotype,HEMAT>LYMPH>LNM>NHL>MTNN>NPTLTFH
+PCAECTCL,Primary Cutaneous CD8 Positive Aggressive Epidermotropic Cytotoxic T-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>PCAECTCL
+PCATCL,Primary Cutaneous Acral CD8 Positive T-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>PCATCL
+PCGDTCL,Primary Cutaneous Gamma Delta T-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>PCGDTCL
+PCLPD,Primary Cutaneous CD30 Positive T-Cell Lymphoproliferative Disorders,HEMAT>LYMPH>LNM>NHL>MTNN>PCLPD
+LYP,Lymphomatoid Papulosis,HEMAT>LYMPH>LNM>NHL>MTNN>PCLPD>LYP
+PCALCL,Primary Cutaneous Anaplastic Large Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>PCLPD>PCALCL
+PCSMTPLD,Primary Cutaneous CD4 Positive Small/Medium T-Cell Lymphoproliferative Disorder,HEMAT>LYMPH>LNM>NHL>MTNN>PCSMTPLD
+PTCL,"Peripheral T-Cell lymphoma, NOS",HEMAT>LYMPH>LNM>NHL>MTNN>PTCL
+SEBVTLC,Systemic EBV Positive T-Cell Lymphoma of Childhood,HEMAT>LYMPH>LNM>NHL>MTNN>SEBVTLC
+SPTCL,Subcutaneous Panniculitis-Like T-Cell Lymphoma,HEMAT>LYMPH>LNM>NHL>MTNN>SPTCL
+SS,Sezary Syndrome,HEMAT>LYMPH>LNM>NHL>MTNN>SS
+TLGL,T-Cell Large Granular Lymphocytic Leukemia,HEMAT>LYMPH>LNM>NHL>MTNN>TLGL
+TPLL,T-Cell Prolymphocytic Leukemia,HEMAT>LYMPH>LNM>NHL>MTNN>TPLL
+PTLD,Posttransplant Lymphoproliferative Disorders,HEMAT>LYMPH>LNM>PTLD
+CHLPTLD,Classical Hodgkin Lymphoma PTLD,HEMAT>LYMPH>LNM>PTLD>CHLPTLD
+FHPTLD,Florid Follicular Hyperplasia PTLD,HEMAT>LYMPH>LNM>PTLD>FHPTLD
+IMPTLD,Infectious Mononucleosis PTLD,HEMAT>LYMPH>LNM>PTLD>IMPTLD
+MPTLD,Monomorphic PTLD,HEMAT>LYMPH>LNM>PTLD>MPTLD
+PHPTLD,Plasmacytic Hyperplasia PTLD,HEMAT>LYMPH>LNM>PTLD>PHPTLD
+PPTLD,Polymorphic PTLD,HEMAT>LYMPH>LNM>PTLD>PPTLD
+TLL,T-Lymphoblastic Leukemia/Lymphoma,HEMAT>LYMPH>LNM>TLL
+ETPLL,Early T-Cell Precursor Lymphoblastic Leukemia,HEMAT>LYMPH>LNM>TLL>ETPLL
+NKCLL,Natural Killer,HEMAT>LYMPH>LNM>TLL>NKCLL
+MYELOID,Myeloid,HEMAT>MYELOID
+MATPL,Myeloid Atypical,HEMAT>MYELOID>MATPL
+MBGN,Myeloid Benign,HEMAT>MYELOID>MBGN
+MNM,Myeloid Neoplasm,HEMAT>MYELOID>MNM
+ALAL,Acute Leukemias of Ambiguous Lineage,HEMAT>MYELOID>MNM>ALAL
+AUL,Acute Undifferentiated Leukemia,HEMAT>MYELOID>MNM>ALAL>AUL
+MPALBCRABL1,Mixed Phenotype Acute Leukemia with t,HEMAT>MYELOID>MNM>ALAL>MPALBCRABL1
+MPALBNOS,"Mixed Phenotype Acute Leukemia, B/Myeloid, NOS",HEMAT>MYELOID>MNM>ALAL>MPALBNOS
+MPALKMT2A,Mixed Phenotype Acute Leukemia with t,HEMAT>MYELOID>MNM>ALAL>MPALKMT2A
+MPALTNOS,"Mixed Phenotype Acute Leukemia, T/Myeloid, NOS",HEMAT>MYELOID>MNM>ALAL>MPALTNOS
+AML,Acute Myeloid Leukemia,HEMAT>MYELOID>MNM>AML
+AMLMRC,AML with Myelodysplasia-Related Changes,HEMAT>MYELOID>MNM>AML>AMLMRC
+AMLNOS,"AML, NOS",HEMAT>MYELOID>MNM>AML>AMLNOS
+ABL,Acute Basophilic Leukemia,HEMAT>MYELOID>MNM>AML>AMLNOS>ABL
+AM,AML with Maturation,HEMAT>MYELOID>MNM>AML>AMLNOS>AM
+AMKL,Acute Megakaryoblastic Leukemia,HEMAT>MYELOID>MNM>AML>AMLNOS>AMKL
+AMLMD,AML with Minimal Differentiation,HEMAT>MYELOID>MNM>AML>AMLNOS>AMLMD
+AMML,Acute Myelomonocytic Leukemia,HEMAT>MYELOID>MNM>AML>AMLNOS>AMML
+AMOL,Acute Monoblastic/Monocytic Leukemia,HEMAT>MYELOID>MNM>AML>AMLNOS>AMOL
+APMF,Acute Panmyelosis with Myelofibrosis,HEMAT>MYELOID>MNM>AML>AMLNOS>APMF
+AWM,AML without Maturation,HEMAT>MYELOID>MNM>AML>AMLNOS>AWM
+PERL,Pure Erythroid Leukemia,HEMAT>MYELOID>MNM>AML>AMLNOS>PERL
+AMLRGA,AML with Recurrent Genetic Abnormalities,HEMAT>MYELOID>MNM>AML>AMLRGA
+AMLBCRABL1,AML with BCR-ABL1,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLBCRABL1
+AMLCBFBMYH11,AML with inv(16)(p13.1q22) or t(16;16)(p13.1;q22);CBFB-MYH11,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLCBFBMYH11
+AMLCEBPA,AML with Biallelic Mutations of CEBPA,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLCEBPA
+AMLDEKNUP214,AML with t(6;9)(p23;q34.1);DEK-NUP214,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLDEKNUP214
+AMLGATA2MECOM,"AML with inv(3)(q21.3q26.2) or t(3;3)(q21.3;q26.2); GATA2, MECOM",HEMAT>MYELOID>MNM>AML>AMLRGA>AMLGATA2MECOM
+AMLMLLT3KMT2A,AML with t(9;11)(p21.3;q23.3);MLLT3-KMT2A,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLMLLT3KMT2A
+AMLNPM1,AML with Mutated NPM1,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLNPM1
+AMLRARA,AML with Variant RARA translocation,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLRARA
+AMLRBM15MKL1,AML,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLRBM15MKL1
+AMLRUNX1,AML with Mutated RUNX1,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLRUNX1
+AMLRUNX1RUNX1T1,AML with t(8;21)(q22;q22.1);RUNX1-RUNX1T1,HEMAT>MYELOID>MNM>AML>AMLRGA>AMLRUNX1RUNX1T1
+APLPMLRARA,APL with PML-RARA,HEMAT>MYELOID>MNM>AML>AMLRGA>APLPMLRARA
+MPRDS,Myeloid Proliferations Related to Down Syndrome,HEMAT>MYELOID>MNM>AML>MPRDS
+MLADS,Myeloid Leukemia Associated with Down Syndrome,HEMAT>MYELOID>MNM>AML>MPRDS>MLADS
+TAM,Transient Abnormal Myelopoiesis,HEMAT>MYELOID>MNM>AML>MPRDS>TAM
+MS,Myeloid Sarcoma,HEMAT>MYELOID>MNM>AML>MS
+TMN,Therapy-Related Myeloid Neoplasms,HEMAT>MYELOID>MNM>AML>TMN
+TAML,Therapy-Related Acute Myeloid Leukemia,HEMAT>MYELOID>MNM>AML>TMN>TAML
+TMDS,Therapy-Related Myelodysplastic Syndrome,HEMAT>MYELOID>MNM>AML>TMN>TMDS
+BPDCN,Blastic Plasmacytoid Dendritic Cell Neoplasm,HEMAT>MYELOID>MNM>BPDCN
+HDCN,Histiocytic and Dendritic Cell Neoplasms,HEMAT>MYELOID>MNM>HDCN
+ECD,Erdheim-Chester Disease,HEMAT>MYELOID>MNM>HDCN>ECD
+FDCS,Follicular Dendritic Cell Sarcoma,HEMAT>MYELOID>MNM>HDCN>FDCS
+FRCT,Fibroblastic Reticular Cell Tumor,HEMAT>MYELOID>MNM>HDCN>FRCT
+HS,Histiocytic Sarcoma,HEMAT>MYELOID>MNM>HDCN>HS
+IDCS,Interdigitating Dendritic Cell Sarcoma,HEMAT>MYELOID>MNM>HDCN>IDCS
+IDCT,Indeterminate Dendritic Cell Tumor,HEMAT>MYELOID>MNM>HDCN>IDCT
+JXG,Disseminated Juvenile Xanthogranuloma,HEMAT>MYELOID>MNM>HDCN>JXG
+LCH,Langerhans Cell Histiocytosis,HEMAT>MYELOID>MNM>HDCN>LCH
+LCS,Langerhans Cell Sarcoma,HEMAT>MYELOID>MNM>HDCN>LCS
+RDD,Rosai-Dorfman Disease,HEMAT>MYELOID>MNM>HDCN>RDD
+MCD,Mastocytosis,HEMAT>MYELOID>MNM>MCD
+CMCD,Cutaneous Mastocytosis,HEMAT>MYELOID>MNM>MCD>CMCD
+MCSL,Mast Cell Sarcoma,HEMAT>MYELOID>MNM>MCD>MCSL
+SM,Systemic Mastocytosis,HEMAT>MYELOID>MNM>MCD>SM
+ASM,Aggressive Systemic Mastocytosis,HEMAT>MYELOID>MNM>MCD>SM>ASM
+ISM,Indolent Systemic Mastocytosis,HEMAT>MYELOID>MNM>MCD>SM>ISM
+SMAHN,Systemic Mastocytosis with an Associated Hematological Neoplasm,HEMAT>MYELOID>MNM>MCD>SM>SMAHN
+SMMCL,Mast Cell Leukemia,HEMAT>MYELOID>MNM>MCD>SM>SMMCL
+SSM,Smoldering Systemic Mastocytosis,HEMAT>MYELOID>MNM>MCD>SM>SSM
+MDS,Myelodysplastic Syndromes,HEMAT>MYELOID>MNM>MDS
+MDS/MPN,Myelodysplastic/Myeloproliferative Neoplasms,HEMAT>MYELOID>MNM>MDS/MPN
+ACML,"Atypical Chronic Myeloid Leukemia, BCR-ABL1-",HEMAT>MYELOID>MNM>MDS/MPN>ACML
+CMML,Chronic Myelomonocytic Leukemia,HEMAT>MYELOID>MNM>MDS/MPN>CMML
+CMML0,Chronic Myelomonocytic Leukemia-0,HEMAT>MYELOID>MNM>MDS/MPN>CMML>CMML0
+CMML1,Chronic Myelomonocytic Leukemia-1,HEMAT>MYELOID>MNM>MDS/MPN>CMML>CMML1
+CMML2,Chronic Myelomonocytic Leukemia-2,HEMAT>MYELOID>MNM>MDS/MPN>CMML>CMML2
+JMML,Juvenile Myelomonocytic Leukemia,HEMAT>MYELOID>MNM>MDS/MPN>JMML
+MDSMPNRST,MDS/MPN with Ring Sideroblasts and Thrombocytosis,HEMAT>MYELOID>MNM>MDS/MPN>MDSMPNRST
+MDSMPNU,"MDS/MPN, Unclassifiable",HEMAT>MYELOID>MNM>MDS/MPN>MDSMPNU
+MDSEB,MDS with Excess Blasts,HEMAT>MYELOID>MNM>MDS>MDSEB
+MDSEB1,MDS with excess blasts-1,HEMAT>MYELOID>MNM>MDS>MDSEB>MDSEB1
+MDSEB2,MDS with excess blasts-2,HEMAT>MYELOID>MNM>MDS>MDSEB>MDSEB2
+MDSID5Q,MDS with Isolated Del,HEMAT>MYELOID>MNM>MDS>MDSID5Q
+MDSMD,MDS with Multilineage Dysplasia,HEMAT>MYELOID>MNM>MDS>MDSMD
+MDSRS,MDS with Ring Sideroblasts,HEMAT>MYELOID>MNM>MDS>MDSRS
+MDSRSMD,MDS with Ring Sideroblasts and Multilineage Dysplasia,HEMAT>MYELOID>MNM>MDS>MDSRS>MDSRSMD
+MDSRSSLD,MDS with Ring Sideroblasts and Single Lineage Dysplasia,HEMAT>MYELOID>MNM>MDS>MDSRS>MDSRSSLD
+MDSSLD,MDS with Single Lineage Dysplasia,HEMAT>MYELOID>MNM>MDS>MDSSLD
+MDSU,"MDS, Unclassifiable",HEMAT>MYELOID>MNM>MDS>MDSU
+RCYC,Refractory Cytopenia of Childhood,HEMAT>MYELOID>MNM>MDS>RCYC
+MLNER,Myeloid/Lymphoid Neoplasms with Eosinophilia and Rearrangement of  PDGFRA/PDGFRB or FGFR1 or with PCM1-JAK2,HEMAT>MYELOID>MNM>MLNER
+MLNFGFR1,Myeloid/Lymphoid Neoplasms with FGFR1 Rearrangement,HEMAT>MYELOID>MNM>MLNER>MLNFGFR1
+MLNPCM1JAK2,Myeloid/Lymphoid Neoplasms with PCM1-JAK2,HEMAT>MYELOID>MNM>MLNER>MLNPCM1JAK2
+MLNPDGFRA,Myeloid/Lymphoid Neoplasms with PDGFRA Rearrangement,HEMAT>MYELOID>MNM>MLNER>MLNPDGFRA
+MLNPDGFRB,Myeloid/Lymphoid Neoplasms with PDGFRB Rearrangement,HEMAT>MYELOID>MNM>MLNER>MLNPDGFRB
+MNGLP,Myeloid Neoplasms with Germ Line Predisposition,HEMAT>MYELOID>MNM>MNGLP
+MPN,Myeloproliferative Neoplasms,HEMAT>MYELOID>MNM>MPN
+CELNOS,"Chronic Eosinophilic Leukemia, NOS",HEMAT>MYELOID>MNM>MPN>CELNOS
+CML,Chronic Myelogenous Leukemia,HEMAT>MYELOID>MNM>MPN>CML
+CMLBCRABL1,"Chronic Myeloid Leukemia, BCR-ABL1+",HEMAT>MYELOID>MNM>MPN>CML>CMLBCRABL1
+CNL,Chronic Neutrophilic Leukemia,HEMAT>MYELOID>MNM>MPN>CNL
+ET,Essential Thrombocythemia,HEMAT>MYELOID>MNM>MPN>ET
+ETMF,Essential Thrombocythemia Myelofibrosis,HEMAT>MYELOID>MNM>MPN>ET>ETMF
+MPNU,"Myeloproliferative Neoplasms, Unclassifiable",HEMAT>MYELOID>MNM>MPN>MPNU
+PMF,Primary Myelofibrosis,HEMAT>MYELOID>MNM>MPN>PMF
+PMFOFS,"Primary Myelofibrosis,Overt Fibrotic Stage",HEMAT>MYELOID>MNM>MPN>PMF>PMFOFS
+PMFPES,"Primary Myelofibrosis, Prefibrotic/Early Stage",HEMAT>MYELOID>MNM>MPN>PMF>PMFPES
+PV,Polycythemia Vera,HEMAT>MYELOID>MNM>MPN>PV
+PVMF,Polycythaemia Vera Myelofibrosis,HEMAT>MYELOID>MNM>MPN>PV>PVMF
+SOLID,Solid Cancer,SOLID
+ADRENAL_GLAND,Adrenal Gland,SOLID>ADRENAL_GLAND
+ACA,Adrenocortical Adenoma,SOLID>ADRENAL_GLAND>ACA
+ACC,Adrenocortical Carcinoma,SOLID>ADRENAL_GLAND>ACC
+PHC,Pheochromocytoma,SOLID>ADRENAL_GLAND>PHC
+AMPULLA_OF_VATER,Ampulla of Vater,SOLID>AMPULLA_OF_VATER
+AMPCA,Ampullary Carcinoma,SOLID>AMPULLA_OF_VATER>AMPCA
+IAMPCA,Intestinal Ampullary Carcinoma,SOLID>AMPULLA_OF_VATER>AMPCA>IAMPCA
+MAMPCA,Mixed Ampullary Carcinoma,SOLID>AMPULLA_OF_VATER>AMPCA>MAMPCA
+PAMPCA,Pancreatobiliary Ampullary Carcinoma,SOLID>AMPULLA_OF_VATER>AMPCA>PAMPCA
+BILIARY_TRACT,Biliary Tract,SOLID>BILIARY_TRACT
+ICPN,Intracholecystic Papillary Neoplasm,SOLID>BILIARY_TRACT>ICPN
+GBC,Gallbladder Cancer,SOLID>BILIARY_TRACT>ICPN>GBC
+GBAD,"Gallbladder Adenocarcinoma, NOS",SOLID>BILIARY_TRACT>ICPN>GBC>GBAD
+GBASC,Adenosquamous Carcinoma of the Gallbladder,SOLID>BILIARY_TRACT>ICPN>GBC>GBASC
+SCGBC,Small Cell Gallbladder Carcinoma,SOLID>BILIARY_TRACT>ICPN>GBC>SCGBC
+IPN,Intraductal Papillary Neoplasm of the Bile Duct,SOLID>BILIARY_TRACT>IPN
+CHOL,Cholangiocarcinoma,SOLID>BILIARY_TRACT>IPN>CHOL
+EHCH,Extrahepatic Cholangiocarcinoma,SOLID>BILIARY_TRACT>IPN>CHOL>EHCH
+IHCH,Intrahepatic Cholangiocarcinoma,SOLID>BILIARY_TRACT>IPN>CHOL>IHCH
+PHCH,Perihilar Cholangiocarcinoma,SOLID>BILIARY_TRACT>IPN>CHOL>PHCH
+NECH,Neuroendocrine Carcinoma of the Bile Duct,SOLID>BILIARY_TRACT>IPN>NECH
+BLADDER,Bladder/Urinary Tract,SOLID>BLADDER
+BLAD,Bladder Adenocarcinoma,SOLID>BLADDER>BLAD
+BLCA,Bladder Urothelial Carcinoma,SOLID>BLADDER>BLCA
+BLSC,Bladder Squamous Cell Carcinoma,SOLID>BLADDER>BLSC
+IMTB,Inflammatory Myofibroblastic Bladder Tumor,SOLID>BLADDER>IMTB
+IUP,Inverted Urothelial Papilloma,SOLID>BLADDER>IUP
+SCB,Sarcomatoid Carcinoma of the Urinary Bladder,SOLID>BLADDER>SCB
+SCBC,Small Cell Bladder Cancer,SOLID>BLADDER>SCBC
+SRCBC,Plasmacytoid/Signet Ring Cell Bladder Carcinoma,SOLID>BLADDER>SRCBC
+UCA,Urethral Cancer,SOLID>BLADDER>UCA
+UAD,Urethral Adenocarcinoma,SOLID>BLADDER>UCA>UAD
+UCU,Urethral Urothelial Carcinoma,SOLID>BLADDER>UCA>UCU
+USCC,Urethral Squamous Cell Carcinoma,SOLID>BLADDER>UCA>USCC
+UPA,Urothelial Papilloma,SOLID>BLADDER>UPA
+URCA,Urachal Carcinoma,SOLID>BLADDER>URCA
+UA,Urachal Adenocarcinoma,SOLID>BLADDER>URCA>UA
+URMM,Mucosal Melanoma of the Urethra,SOLID>BLADDER>URMM
+UTUC,Upper Tract Urothelial Carcinoma,SOLID>BLADDER>UTUC
+BONE,Bone,SOLID>BONE
+ADMA,Adamantinoma,SOLID>BONE>ADMA
+CHBL,Chondroblastoma,SOLID>BONE>CHBL
+CHDM,Chordoma,SOLID>BONE>CHDM
+CCHDM,Conventional Type Chordoma,SOLID>BONE>CHDM>CCHDM
+DDCHDM,Dedifferentiated Chordoma,SOLID>BONE>CHDM>DDCHDM
+CHS,Chondrosarcoma,SOLID>BONE>CHS
+DDCHS,Dedifferentiated Chondrosarcoma,SOLID>BONE>CHS>DDCHS
+EMCHS,Extraskeletal Myxoid Chondrosarcoma,SOLID>BONE>CHS>EMCHS
+MCHS,Mesenchymal Chondrosarcoma,SOLID>BONE>CHS>MCHS
+MYCHS,Myxoid Chondrosarcoma,SOLID>BONE>CHS>MYCHS
+ES,Ewing Sarcoma,SOLID>BONE>ES
+GCTB,Giant Cell Tumor of Bone,SOLID>BONE>GCTB
+OS,Osteosarcoma,SOLID>BONE>OS
+CHOS,Chondroblastic Osteosarcoma,SOLID>BONE>OS>CHOS
+FIOS,Fibroblastic Osteosarcoma,SOLID>BONE>OS>FIOS
+HGSOS,High-Grade Surface Osteosarcoma,SOLID>BONE>OS>HGSOS
+LGCOS,Low-Grade Central Osteosarcoma,SOLID>BONE>OS>LGCOS
+OSOS,Osteoblastic Osteosarcoma,SOLID>BONE>OS>OSOS
+PAOS,Parosteal Osteosarcoma,SOLID>BONE>OS>PAOS
+PEOS,Periosteal Osteosarcoma,SOLID>BONE>OS>PEOS
+SCOS,Small Cell Osteosarcoma,SOLID>BONE>OS>SCOS
+SECOS,Secondary Osteosarcoma,SOLID>BONE>OS>SECOS
+TEOS,Telangiectatic Osteosarcoma,SOLID>BONE>OS>TEOS
+BOWEL,Bowel,SOLID>BOWEL
+AGA,Anal Gland Adenocarcinoma,SOLID>BOWEL>AGA
+ANSC,Anal Squamous Cell Carcinoma,SOLID>BOWEL>ANSC
+APAD,Appendiceal Adenocarcinoma,SOLID>BOWEL>APAD
+CTAAP,Colonic Type Adenocarcinoma of the Appendix,SOLID>BOWEL>APAD>CTAAP
+GCCAP,Goblet Cell Adenocarcinoma of the Appendix,SOLID>BOWEL>APAD>GCCAP
+MAAP,Mucinous Adenocarcinoma of the Appendix,SOLID>BOWEL>APAD>MAAP
+SRAP,Signet Ring Cell Type of the Appendix,SOLID>BOWEL>APAD>SRAP
+ARMM,Anorectal Mucosal Melanoma,SOLID>BOWEL>ARMM
+CMC,Medullary Carcinoma of the Colon,SOLID>BOWEL>CMC
+COADREAD,Colorectal Adenocarcinoma,SOLID>BOWEL>COADREAD
+CAIS,Colon Adenocarcinoma In Situ,SOLID>BOWEL>COADREAD>CAIS
+COAD,Colon Adenocarcinoma,SOLID>BOWEL>COADREAD>COAD
+CRACNE,Colorectal Adenocarcinoma with Neuroendocrine Differentiation,SOLID>BOWEL>COADREAD>CRACNE
+CRASC,Colorectal Adenosquamous Carcinoma,SOLID>BOWEL>COADREAD>CRASC
+MACR,Mucinous Adenocarcinoma of the Colon and Rectum,SOLID>BOWEL>COADREAD>MACR
+READ,Rectal Adenocarcinoma,SOLID>BOWEL>COADREAD>READ
+SRCCR,Signet Ring Cell Adenocarcinoma of the Colon and Rectum,SOLID>BOWEL>COADREAD>SRCCR
+GINET,Gastrointestinal Neuroendocrine Tumors,SOLID>BOWEL>GINET
+AWDNET,Well-Differentiated Neuroendocrine Tumor of the Appendix,SOLID>BOWEL>GINET>AWDNET
+CWDNET,Well-Differentiated Neuroendocrine Tumor of the Colon,SOLID>BOWEL>GINET>CWDNET
+HGNEC,High-Grade Neuroendocrine Carcinoma of the Colon and Rectum,SOLID>BOWEL>GINET>HGNEC
+MINENCR,Mixed Neuroendocrine Non-Neuroendocrine Neoplasia of the Colon and Rectum,SOLID>BOWEL>GINET>MINENCR
+RWDNET,Well-Differentiated Neuroendocrine Tumor of the Rectum,SOLID>BOWEL>GINET>RWDNET
+SBWDNET,Small Bowel Well-Differentiated Neuroendocrine Tumor,SOLID>BOWEL>GINET>SBWDNET
+LAMN,Low-grade Appendiceal Mucinous Neoplasm,SOLID>BOWEL>LAMN
+SBC,Small Bowel Cancer,SOLID>BOWEL>SBC
+DA,Duodenal Adenocarcinoma,SOLID>BOWEL>SBC>DA
+SIC,Small Intestinal Carcinoma,SOLID>BOWEL>SIC
+TAC,Tubular Adenoma of the Colon,SOLID>BOWEL>TAC
+BRAIN,CNS/Brain,SOLID>BRAIN
+BGCT,"Germ Cell Tumor, Brain",SOLID>BRAIN>BGCT
+BCCA,Choriocarcinoma,SOLID>BRAIN>BGCT>BCCA
+BEC,Embryonal Carcinoma,SOLID>BRAIN>BGCT>BEC
+BIMT,"Immature Teratoma, Brain",SOLID>BRAIN>BGCT>BIMT
+BMGCT,"Mixed Germ Cell Tumor, Brain",SOLID>BRAIN>BGCT>BMGCT
+BMGT,"Malignant Teratoma, Brain",SOLID>BRAIN>BGCT>BMGT
+BMT,"Mature Teratoma, Brain",SOLID>BRAIN>BGCT>BMT
+BYST,"Yolk Sac Tumor, Brain",SOLID>BRAIN>BGCT>BYST
+GMN,Germinoma,SOLID>BRAIN>BGCT>GMN
+CPT,Choroid Plexus Tumor,SOLID>BRAIN>CPT
+ACPP,Atypical Choroid Plexus Papilloma,SOLID>BRAIN>CPT>ACPP
+CPC,Choroid Plexus Carcinoma,SOLID>BRAIN>CPT>CPC
+CPP,Choroid Plexus Papilloma,SOLID>BRAIN>CPT>CPP
+DIFG,Diffuse Glioma,SOLID>BRAIN>DIFG
+AASTR,Anaplastic Astrocytoma,SOLID>BRAIN>DIFG>AASTR
+AOAST,Anaplastic Oligoastrocytoma,SOLID>BRAIN>DIFG>AOAST
+AODG,Anaplastic Oligodendroglioma,SOLID>BRAIN>DIFG>AODG
+ASTR,Astrocytoma,SOLID>BRAIN>DIFG>ASTR
+DASTR,Diffuse Astrocytoma,SOLID>BRAIN>DIFG>DASTR
+DIPG,Diffuse Intrinsic Pontine Glioma,SOLID>BRAIN>DIFG>DIPG
+GB,Glioblastoma,SOLID>BRAIN>DIFG>GB
+GBM,Glioblastoma Multiforme,SOLID>BRAIN>DIFG>GB>GBM
+GSARC,Gliosarcoma,SOLID>BRAIN>DIFG>GB>GSARC
+SCGBM,Small Cell Glioblastoma,SOLID>BRAIN>DIFG>GB>SCGBM
+GNOS,"Glioma, NOS",SOLID>BRAIN>DIFG>GNOS
+HGGNOS,"High-Grade Glioma, NOS",SOLID>BRAIN>DIFG>HGGNOS
+OAST,Oligoastrocytoma,SOLID>BRAIN>DIFG>OAST
+ODG,Oligodendroglioma,SOLID>BRAIN>DIFG>ODG
+EMBT,Embryonal Tumor,SOLID>BRAIN>EMBT
+AMBL,Large Cell/Anaplastic Medulloblastoma,SOLID>BRAIN>EMBT>AMBL
+AMBLNOS,"Anaplastic Medulloblastoma, NOS",SOLID>BRAIN>EMBT>AMBL>AMBLNOS
+AMBLNWS,"Anaplastic Medulloblastoma, Non-WNT, Non-SHH",SOLID>BRAIN>EMBT>AMBL>AMBLNWS
+AMBLNWSG3,"Anaplastic Medulloblastoma, Group 3",SOLID>BRAIN>EMBT>AMBL>AMBLNWS>AMBLNWSG3
+AMBLNWSG4,"Anaplastic Medulloblastoma, Group 4",SOLID>BRAIN>EMBT>AMBL>AMBLNWS>AMBLNWSG4
+AMBLSHH,"Anaplastic Medulloblastoma, SHH Subtype",SOLID>BRAIN>EMBT>AMBL>AMBLSHH
+ATRT,Atypical Teratoid/Rhabdoid Tumor,SOLID>BRAIN>EMBT>ATRT
+DMBL,Desmoplastic/Nodular Medulloblastoma,SOLID>BRAIN>EMBT>DMBL
+DMBLNOS,"Desmoplastic/Nodular Medulloblastoma, NOS",SOLID>BRAIN>EMBT>DMBL>DMBLNOS
+DMBLSHH,"Desmoplastic/Nodular Medulloblastoma, SHH Subtype",SOLID>BRAIN>EMBT>DMBL>DMBLSHH
+ETANTR,Embryonal Tumor with Abundant Neuropil and True Rosettes,SOLID>BRAIN>EMBT>ETANTR
+MBEN,Medulloblastoma with Extensive Nodularity,SOLID>BRAIN>EMBT>MBEN
+MBENNOS,"Medulloblastoma with Extensive Nodularity, NOS",SOLID>BRAIN>EMBT>MBEN>MBENNOS
+MBENSHH,"Medulloblastoma with Extensive Nodularity, SHH Subtype",SOLID>BRAIN>EMBT>MBEN>MBENSHH
+MBL,Medulloblastoma,SOLID>BRAIN>EMBT>MBL
+MBLNOS,"Medulloblastoma, NOS",SOLID>BRAIN>EMBT>MBL>MBLNOS
+MBLNWS,"Medulloblastoma, Non-WNT, Non-SHH",SOLID>BRAIN>EMBT>MBL>MBLNWS
+MBLG3,"Medulloblastoma, Group 3",SOLID>BRAIN>EMBT>MBL>MBLNWS>MBLG3
+MBLG4,"Medulloblastoma, Group 4",SOLID>BRAIN>EMBT>MBL>MBLNWS>MBLG4
+MBLSHH,"Medulloblastoma, SHH Subtype",SOLID>BRAIN>EMBT>MBL>MBLSHH
+MBLWNT,"Medulloblastoma, WNT Subtype",SOLID>BRAIN>EMBT>MBL>MBLWNT
+MDEP,Medulloepithelioma,SOLID>BRAIN>EMBT>MDEP
+MMB,Medullomyoblastoma,SOLID>BRAIN>EMBT>MMB
+MMBL,Melanotic Medulloblastoma,SOLID>BRAIN>EMBT>MMBL
+ONBL,Olfactory Neuroblastoma,SOLID>BRAIN>EMBT>ONBL
+PNET,Primitive Neuroectodermal Tumor,SOLID>BRAIN>EMBT>PNET
+ENCG,Encapsulated Glioma,SOLID>BRAIN>ENCG
+AGNG,Anaplastic Ganglioglioma,SOLID>BRAIN>ENCG>AGNG
+APXA,Anaplastic Pleomorphic Xanthoastrocytoma,SOLID>BRAIN>ENCG>APXA
+DNT,Dysembryoplastic Neuroepithelial Tumor,SOLID>BRAIN>ENCG>DNT
+GNC,Gangliocytoma,SOLID>BRAIN>ENCG>GNC
+GNG,Ganglioglioma,SOLID>BRAIN>ENCG>GNG
+LGGNOS,"Low-Grade Glioma, NOS",SOLID>BRAIN>ENCG>LGGNOS
+PAST,Pilocytic Astrocytoma,SOLID>BRAIN>ENCG>PAST
+PMA,Pilomyxoid Astrocytoma,SOLID>BRAIN>ENCG>PMA
+PXA,Pleomorphic Xanthoastrocytoma,SOLID>BRAIN>ENCG>PXA
+EPMT,Ependymomal Tumor,SOLID>BRAIN>EPMT
+APE,Anaplastic Ependymoma,SOLID>BRAIN>EPMT>APE
+CCE,Clear Cell Ependymoma,SOLID>BRAIN>EPMT>CCE
+EPM,Ependymoma,SOLID>BRAIN>EPMT>EPM
+MPE,Myxopapillary Ependymoma,SOLID>BRAIN>EPMT>MPE
+SUBE,Subependymoma,SOLID>BRAIN>EPMT>SUBE
+MBT,Miscellaneous Brain Tumor,SOLID>BRAIN>MBT
+HGNET,High-Grade Neuroepithelial Tumor,SOLID>BRAIN>MBT>HGNET
+HMBL,Hemangioblastoma,SOLID>BRAIN>MBT>HMBL
+LGNET,Low-Grade Neuroepithelial Tumor,SOLID>BRAIN>MBT>LGNET
+MCHSCNS,Mesenchymal Chondrosarcoma of the CNS,SOLID>BRAIN>MBT>MCHSCNS
+MLYM,Malignant Lymphoma,SOLID>BRAIN>MBT>MLYM
+MT,Malignant Tumor,SOLID>BRAIN>MBT>MT
+PBT,Primary Brain Tumor,SOLID>BRAIN>MBT>PBT
+PRNET,Primary Neuroepithelial Tumor,SOLID>BRAIN>MBT>PRNET
+MNET,Miscellaneous Neuroepithelial Tumor,SOLID>BRAIN>MNET
+ANGL,Angiocentric Glioma,SOLID>BRAIN>MNET>ANGL
+ASTB,Astroblastoma,SOLID>BRAIN>MNET>ASTB
+CHGL,Chordoid Glioma of the Third Ventricle,SOLID>BRAIN>MNET>CHGL
+CLNC,Cerebellar Liponeurocytoma,SOLID>BRAIN>MNET>CLNC
+CNC,Central Neurocytoma,SOLID>BRAIN>MNET>CNC
+DIA,Desmoplastic Infantile Astrocytoma,SOLID>BRAIN>MNET>DIA
+DIG,Desmoplastic Infantile Ganglioglioma,SOLID>BRAIN>MNET>DIG
+EVN,Extraventricular Neurocytoma,SOLID>BRAIN>MNET>EVN
+LDD,Dysplastic Gangliocytoma of the Cerebellum/Lhermitte-Duclos Disease,SOLID>BRAIN>MNET>LDD
+PGNT,Papillary Glioneuronal Tumor,SOLID>BRAIN>MNET>PGNT
+RGNT,Rosette-forming Glioneuronal Tumor of the Fourth Ventricle,SOLID>BRAIN>MNET>RGNT
+MNGT,Meningothelial Tumor,SOLID>BRAIN>MNGT
+ANM,Anaplastic Meningioma,SOLID>BRAIN>MNGT>ANM
+ATM,Atypical Meningioma,SOLID>BRAIN>MNGT>ATM
+CCM,Clear cell Meningioma,SOLID>BRAIN>MNGT>CCM
+CHOM,Chordoid Meningioma,SOLID>BRAIN>MNGT>CHOM
+HPCCNS,Hemangiopericytoma of the Central Nervous System,SOLID>BRAIN>MNGT>HPCCNS
+MNG,Meningioma,SOLID>BRAIN>MNGT>MNG
+PPM,Papillary Meningioma,SOLID>BRAIN>MNGT>PPM
+RHM,Rhabdoid Meningioma,SOLID>BRAIN>MNGT>RHM
+SFTCNS,Solitary Fibrous Tumor of the Central Nervous System,SOLID>BRAIN>MNGT>SFTCNS
+PCNSMT,Primary CNS Melanocytic Tumors,SOLID>BRAIN>PCNSMT
+MELC,Melanocytoma,SOLID>BRAIN>PCNSMT>MELC
+PCNSM,Primary CNS Melanoma,SOLID>BRAIN>PCNSMT>PCNSM
+PINT,Pineal Tumor,SOLID>BRAIN>PINT
+PBL,Pineoblastoma,SOLID>BRAIN>PINT>PBL
+PINC,Pineocytoma,SOLID>BRAIN>PINT>PINC
+PPTID,Pineal Parenchymal Tumor of Intermediate Differentiation,SOLID>BRAIN>PINT>PPTID
+PTPR,Papillary Tumor of the Pineal Region,SOLID>BRAIN>PINT>PTPR
+SELT,Sellar Tumor,SOLID>BRAIN>SELT
+ACPG,"Craniopharyngioma, Adamantinomatous Type",SOLID>BRAIN>SELT>ACPG
+APTAD,Atypical Pituitary Adenoma,SOLID>BRAIN>SELT>APTAD
+GCT,Granular Cell Tumor,SOLID>BRAIN>SELT>GCT
+PCGP,"Craniopharyngioma, Papillary Type",SOLID>BRAIN>SELT>PCGP
+PTAD,Pituitary Adenoma,SOLID>BRAIN>SELT>PTAD
+PTCA,Pituitary Carcinoma,SOLID>BRAIN>SELT>PTCA
+PTCY,Pituicytoma,SOLID>BRAIN>SELT>PTCY
+SCOAH,Spindle Cell Oncocytoma of the Adenohypophysis,SOLID>BRAIN>SELT>SCOAH
+BREAST,Breast,SOLID>BREAST
+BFN,Breast Fibroepithelial Neoplasms,SOLID>BREAST>BFN
+FA,Fibroadenoma,SOLID>BREAST>BFN>FA
+PT,Phyllodes Tumor of the Breast,SOLID>BREAST>BFN>PT
+BLPT,Borderline Phyllodes Tumor of the Breast,SOLID>BREAST>BFN>PT>BLPT
+BPT,Benign Phyllodes Tumor of the Breast,SOLID>BREAST>BFN>PT>BPT
+MPT,Malignant Phyllodes Tumor of the Breast,SOLID>BREAST>BFN>PT>MPT
+BNNOS,"Breast Neoplasm, NOS",SOLID>BREAST>BNNOS
+BRAME,Adenomyoepithelioma of the Breast,SOLID>BREAST>BRAME
+BRCA,Invasive Breast Carcinoma,SOLID>BREAST>BRCA
+ACBC,Adenoid Cystic Breast Cancer,SOLID>BREAST>BRCA>ACBC
+BRCA:3N,Invasive Breast Carcinoma [triple negative],SOLID>BREAST>BRCA>BRCA:3N
+BRCA:HR+HER-,"Invasive Breast Carcinoma [hormone receptor positive, HER2 negative]",SOLID>BREAST>BRCA>BRCA:HR+HER-
+BRCANOS,"Breast Invasive Cancer, NOS",SOLID>BREAST>BRCA>BRCANOS
+BRCNOS,"Breast Invasive Carcinoma, NOS",SOLID>BREAST>BRCA>BRCNOS
+BRSRCC,Breast Carcinoma with Signet Ring,SOLID>BREAST>BRCA>BRSRCC
+CSNOS,"Breast Invasive Carcinosarcoma, NOS",SOLID>BREAST>BRCA>CSNOS
+IDC,Breast Invasive Ductal Carcinoma,SOLID>BREAST>BRCA>IDC
+ILC,Breast Invasive Lobular Carcinoma,SOLID>BREAST>BRCA>ILC
+IMMC,Breast Invasive Mixed Mucinous Carcinoma,SOLID>BREAST>BRCA>IMMC
+MDLC,Breast Mixed Ductal and Lobular Carcinoma,SOLID>BREAST>BRCA>MDLC
+SPC,Solid Papillary Carcinoma of the Breast,SOLID>BREAST>BRCA>SPC
+DCIS,Breast Ductal Carcinoma In Situ,SOLID>BREAST>DCIS
+PD,Paget Disease of the Nipple,SOLID>BREAST>DCIS>PD
+IBC,Inflammatory Breast Cancer,SOLID>BREAST>IBC
+JSCB,Juvenile Secretory Carcinoma of the Breast,SOLID>BREAST>JSCB
+LCIS,Breast Lobular Carcinoma In Situ,SOLID>BREAST>LCIS
+MBC,Metaplastic Breast Cancer,SOLID>BREAST>MBC
+EMBC,Epithelial Type Metaplastic Breast Cancer,SOLID>BREAST>MBC>EMBC
+MASC,Metaplastic Adenosquamous Carcinoma,SOLID>BREAST>MBC>EMBC>MASC
+MASCC,Metaplastic Adenocarcinoma with Spindle Cell Differentiation,SOLID>BREAST>MBC>EMBC>MASCC
+MSCC,Metaplastic Squamous Cell Carcinoma,SOLID>BREAST>MBC>EMBC>MSCC
+MMBC,Mixed Type Metaplastic Breast Cancer,SOLID>BREAST>MBC>MMBC
+CCHM,Carcinoma with Chondroid Metaplasia,SOLID>BREAST>MBC>MMBC>CCHM
+COM,Carcinoma with Osseous Metaplasia,SOLID>BREAST>MBC>MMBC>COM
+MCS,Metaplastic Carcinosarcoma,SOLID>BREAST>MBC>MMBC>MCS
+PBS,Breast Sarcoma,SOLID>BREAST>PBS
+BA,Breast Angiosarcoma,SOLID>BREAST>PBS>BA
+CERVIX,Cervix,SOLID>CERVIX
+CABC,Cervical Adenoid Basal Carcinoma,SOLID>CERVIX>CABC
+CACC,Cervical Adenoid Cystic Carcinoma,SOLID>CERVIX>CACC
+CEAD,Cervical Adenocarcinoma,SOLID>CERVIX>CEAD
+CECC,Cervical Clear Cell Carcinoma,SOLID>CERVIX>CEAD>CECC
+CEEN,Cervical Endometrioid Carcinoma,SOLID>CERVIX>CEAD>CEEN
+CEMN,Mesonephric Carcinoma,SOLID>CERVIX>CEAD>CEMN
+CEMU,Mucinous Carcinoma,SOLID>CERVIX>CEAD>CEMU
+GCEMU,Gastric Type Mucinous Carcinoma,SOLID>CERVIX>CEAD>CEMU>GCEMU
+ICEMU,Intestinal Type Mucinous Carcinoma,SOLID>CERVIX>CEAD>CEMU>ICEMU
+SCEMU,Signet Ring Mucinous Carcinoma,SOLID>CERVIX>CEAD>CEMU>SCEMU
+CESE,Cervical Serous Carcinoma,SOLID>CERVIX>CEAD>CESE
+CEVG,Villoglandular Carcinoma,SOLID>CERVIX>CEAD>CEVG
+ECAD,Endocervical Adenocarcinoma,SOLID>CERVIX>CEAD>ECAD
+CEAIS,Cervical Adenocarcinoma In Situ,SOLID>CERVIX>CEAIS
+CEAS,Cervical Adenosquamous Carcinoma,SOLID>CERVIX>CEAS
+CEGCC,Glassy Cell Carcinoma of the Cervix,SOLID>CERVIX>CEGCC
+CELI,Cervical Leiomyosarcoma,SOLID>CERVIX>CELI
+CEMEC,Cervical Mucoepidermoid Carcinoma,SOLID>CERVIX>CEMEC
+CENE,Cervical Neuroendocrine Tumor,SOLID>CERVIX>CENE
+CERMS,Cervical Rhabdomyosarcoma,SOLID>CERVIX>CERMS
+CESC,Cervical Squamous Cell Carcinoma,SOLID>CERVIX>CESC
+MCCE,Mixed Cervical Carcinoma,SOLID>CERVIX>MCCE
+SCCE,Small Cell Carcinoma of the Cervix,SOLID>CERVIX>SCCE
+VGCE,Villoglandular Adenocarcinoma of the Cervix,SOLID>CERVIX>VGCE
+EYE,Eye,SOLID>EYE
+LGT,Lacrimal Gland Tumor,SOLID>EYE>LGT
+ACLG,Adenoid Cystic Carcinoma of the Lacrimal Gland,SOLID>EYE>LGT>ACLG
+SCLG,Squamous Cell Carcinoma of the Lacrimal Gland,SOLID>EYE>LGT>SCLG
+OM,Ocular Melanoma,SOLID>EYE>OM
+CM,Conjunctival Melanoma,SOLID>EYE>OM>CM
+UM,Uveal Melanoma,SOLID>EYE>OM>UM
+RBL,Retinoblastoma,SOLID>EYE>RBL
+HEAD_NECK,Head and Neck,SOLID>HEAD_NECK
+HNMUCM,Head and Neck Mucosal Melanoma,SOLID>HEAD_NECK>HNMUCM
+HNSC,Head and Neck Squamous Cell Carcinoma,SOLID>HEAD_NECK>HNSC
+HNSCUP,Head and Neck Squamous Cell Carcinoma of Unknown Primary,SOLID>HEAD_NECK>HNSC>HNSCUP
+HPHSC,Hypopharynx Squamous Cell Carcinoma,SOLID>HEAD_NECK>HNSC>HPHSC
+LXSC,Larynx Squamous Cell Carcinoma,SOLID>HEAD_NECK>HNSC>LXSC
+OCSC,Oral Cavity Squamous Cell Carcinoma,SOLID>HEAD_NECK>HNSC>OCSC
+OPHSC,Oropharynx Squamous Cell Carcinoma,SOLID>HEAD_NECK>HNSC>OPHSC
+SNSC,Sinonasal Squamous Cell Carcinoma,SOLID>HEAD_NECK>HNSC>SNSC
+NPC,Nasopharyngeal Carcinoma,SOLID>HEAD_NECK>NPC
+OHNCA,"Head and Neck Carcinoma, Other",SOLID>HEAD_NECK>OHNCA
+ASCT,Adenosquamous Carcinoma of the Tongue,SOLID>HEAD_NECK>OHNCA>ASCT
+EMYOCA,Epithelial-Myoepithelial Carcinoma,SOLID>HEAD_NECK>OHNCA>EMYOCA
+HNNE,Head and Neck Neuroendocrine Carcinoma,SOLID>HEAD_NECK>OHNCA>HNNE
+NMCHN,NUT Midline Carcinoma of the Head and Neck,SOLID>HEAD_NECK>OHNCA>NMCHN
+ODGC,Odontogenic Carcinoma,SOLID>HEAD_NECK>OHNCA>ODGC
+CCOC,Clear Cell Odontogenic Carcinoma,SOLID>HEAD_NECK>OHNCA>ODGC>CCOC
+SNA,Sinonasal Adenocarcinoma,SOLID>HEAD_NECK>OHNCA>SNA
+SNANE,Sinonasal Adenocarcinoma with Neuroendocrine Differentiation,SOLID>HEAD_NECK>OHNCA>SNA>SNANE
+SNLEC,Sinonasal Lymphoepitheloid Carcinoma,SOLID>HEAD_NECK>OHNCA>SNLEC
+SNUC,Sinonasal Undifferentiated Carcinoma,SOLID>HEAD_NECK>OHNCA>SNUC
+PTH,Parathyroid Cancer,SOLID>HEAD_NECK>PTH
+PTHC,Parathyroid Carcinoma,SOLID>HEAD_NECK>PTH>PTHC
+SACA,Salivary Carcinoma,SOLID>HEAD_NECK>SACA
+ACCC,Acinic Cell Carcinoma,SOLID>HEAD_NECK>SACA>ACCC
+ACYC,Adenoid Cystic Carcinoma of Salivary Gland,SOLID>HEAD_NECK>SACA>ACYC
+BCAC,Basal Cell Adenocarcinoma,SOLID>HEAD_NECK>SACA>BCAC
+CAEXPA,Carcinoma ex Pleomorphic Adenoma,SOLID>HEAD_NECK>SACA>CAEXPA
+HNMASC,Mammary Analogue Secretory Carcinoma of Salivary Gland Origin,SOLID>HEAD_NECK>SACA>HNMASC
+MUCC,Mucoepidermoid Carcinoma,SOLID>HEAD_NECK>SACA>MUCC
+MYEC,Myoepithelial Carcinoma,SOLID>HEAD_NECK>SACA>MYEC
+OSACA,"Salivary Carcinoma, Other",SOLID>HEAD_NECK>SACA>OSACA
+PAC,Polymorphous Adenocarcinoma,SOLID>HEAD_NECK>SACA>PAC
+PADA,Pleomorphic Adenoma,SOLID>HEAD_NECK>SACA>PADA
+SAAD,Salivary Adenocarcinoma,SOLID>HEAD_NECK>SACA>SAAD
+SDCA,Salivary Duct Carcinoma,SOLID>HEAD_NECK>SACA>SDCA
+SGO,Salivary Gland Oncocytoma,SOLID>HEAD_NECK>SACA>SGO
+SBL,Sialoblastoma,SOLID>HEAD_NECK>SBL
+SGCS,Salivary Carcinosarcoma,SOLID>HEAD_NECK>SGCS
+KIDNEY,Kidney,SOLID>KIDNEY
+CCSK,Clear Cell Sarcoma of Kidney,SOLID>KIDNEY>CCSK
+MRT,Rhabdoid Cancer,SOLID>KIDNEY>MRT
+RCC,Renal Cell Carcinoma,SOLID>KIDNEY>RCC
+CCRCC,Renal Clear Cell Carcinoma,SOLID>KIDNEY>RCC>CCRCC
+SCCRCC,Renal Clear Cell Carcinoma with Sarcomatoid Features,SOLID>KIDNEY>RCC>CCRCC>SCCRCC
+NCCRCC,Renal Non-Clear Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC
+CCPRC,Clear Cell Papillary Renal Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>CCPRC
+CDRCC,Collecting Duct Renal Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>CDRCC
+CHRCC,Chromophobe Renal Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>CHRCC
+FHRCC,FH-Deficient Renal Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>FHRCC
+MRC,Renal Medullary Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>MRC
+MTSCC,Renal Mucinous Tubular Spindle Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>MTSCC
+PRCC,Papillary Renal Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>PRCC
+RAML,Renal Angiomyolipoma,SOLID>KIDNEY>RCC>NCCRCC>RAML
+ROCY,Renal Oncocytoma,SOLID>KIDNEY>RCC>NCCRCC>ROCY
+RSCC,Renal Small Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>RSCC
+SRCC,Sarcomatoid Renal Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>SRCC
+TRCC,Translocation-Associated Renal Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>TRCC
+URCC,Unclassified Renal Cell Carcinoma,SOLID>KIDNEY>RCC>NCCRCC>URCC
+RNET,Renal Neuroendocrine Tumor,SOLID>KIDNEY>RNET
+WT,Wilms' Tumor,SOLID>KIDNEY>WT
+LIVER,Liver,SOLID>LIVER
+FLC,Fibrolamellar Carcinoma,SOLID>LIVER>FLC
+HCC,Hepatocellular Carcinoma,SOLID>LIVER>HCC
+HCCIHCH,Hepatocellular Carcinoma plus Intrahepatic Cholangiocarcinoma,SOLID>LIVER>HCCIHCH
+LIAD,Hepatocellular Adenoma,SOLID>LIVER>LIAD
+LIAS,Liver Angiosarcoma,SOLID>LIVER>LIAS
+LIHB,Hepatoblastoma,SOLID>LIVER>LIHB
+LIMNET,Malignant Nonepithelial Tumor of the Liver,SOLID>LIVER>LIMNET
+MRTL,Malignant Rhabdoid Tumor of the Liver,SOLID>LIVER>MRTL
+UESL,Undifferentiated Embryonal Sarcoma of the Liver,SOLID>LIVER>UESL
+LUNG,Lung,SOLID>LUNG
+CSCLC,Combined Small Cell Lung Carcinoma,SOLID>LUNG>CSCLC
+IMTL,Inflammatory Myofibroblastic Lung Tumor,SOLID>LUNG>IMTL
+LAIS,Lung Adenocarcinoma In Situ,SOLID>LUNG>LAIS
+LAM,Pulmonary Lymphangiomyomatosis,SOLID>LUNG>LAM
+LNET,Lung Neuroendocrine Tumor,SOLID>LUNG>LNET
+ALUCA,Atypical Lung Carcinoid,SOLID>LUNG>LNET>ALUCA
+LUCA,Lung Carcinoid,SOLID>LUNG>LNET>LUCA
+LUNE,Large Cell Neuroendocrine Carcinoma,SOLID>LUNG>LNET>LUNE
+SCLC,Small Cell Lung Cancer,SOLID>LUNG>LNET>SCLC
+NSCLC,Non-Small Cell Lung Cancer,SOLID>LUNG>NSCLC
+CMPT,Ciliated Muconodular Papillary Tumor of the Lung,SOLID>LUNG>NSCLC>CMPT
+LCLC,Large Cell Lung Carcinoma,SOLID>LUNG>NSCLC>LCLC
+BLCLC,Basaloid Large Cell Carcinoma of the Lung,SOLID>LUNG>NSCLC>LCLC>BLCLC
+CCLC,Clear Cell Carcinoma of the Lung,SOLID>LUNG>NSCLC>LCLC>CCLC
+GCLC,Giant Cell Carcinoma of the Lung,SOLID>LUNG>NSCLC>LCLC>GCLC
+LECLC,Lymphoepithelioma-like Carcinoma of the Lung,SOLID>LUNG>NSCLC>LCLC>LECLC
+RLCLC,Large Cell Lung Carcinoma With Rhabdoid Phenotype,SOLID>LUNG>NSCLC>LCLC>RLCLC
+LUAD,Lung Adenocarcinoma,SOLID>LUNG>NSCLC>LUAD
+LUAS,Lung Adenosquamous Carcinoma,SOLID>LUNG>NSCLC>LUAS
+LUPC,Pleomorphic Carcinoma of the Lung,SOLID>LUNG>NSCLC>LUPC
+LUSC,Lung Squamous Cell Carcinoma,SOLID>LUNG>NSCLC>LUSC
+NSCLCPD,Poorly Differentiated Non-Small Cell Lung Cancer,SOLID>LUNG>NSCLC>NSCLCPD
+NUTCL,NUT Carcinoma of the Lung,SOLID>LUNG>NSCLC>NUTCL
+SGTTL,Salivary Gland-Type Tumor of the Lung,SOLID>LUNG>NSCLC>SGTTL
+LUACC,Adenoid Cystic Carcinoma of the Lung,SOLID>LUNG>NSCLC>SGTTL>LUACC
+LUMEC,Mucoepidermoid Carcinoma of the Lung,SOLID>LUNG>NSCLC>SGTTL>LUMEC
+SPCC,Spindle Cell Carcinoma of the Lung,SOLID>LUNG>NSCLC>SPCC
+PPB,Pleuropulmonary Blastoma,SOLID>LUNG>PPB
+SARCL,Sarcomatoid Carcinoma of the Lung,SOLID>LUNG>SARCL
+OTHER,Other,SOLID>OTHER
+AIS,Adenocarcinoma In Situ,SOLID>OTHER>AIS
+BENIGN,Benign Neoplasia,SOLID>OTHER>BENIGN
+CAP,Cancer  of Any Primary,SOLID>OTHER>CAP
+CAPACNE,Adenocarcinoma with Neuroendocrine Differentiation of Any Primary,SOLID>OTHER>CAP>CAPACNE
+CAPC,Carcinoma of Any Primary,SOLID>OTHER>CAP>CAPC
+CAPCAS,Carcinosarcoma of Any Primary,SOLID>OTHER>CAP>CAPCAS
+CAPLEC,Lymphoepitheloid Carcinoma of Any Primary,SOLID>OTHER>CAP>CAPLEC
+CAPMAD,Mucinous Adenocarcinoma of Any Primary,SOLID>OTHER>CAP>CAPMAD
+CAPMINEN,Mixed Neuroendocrine Non-Neuroendocrine Neoplasia of Any Primary,SOLID>OTHER>CAP>CAPMINEN
+CAPNEC,Neuroendocrine Carcinoma of Any Primary,SOLID>OTHER>CAP>CAPNEC
+CAPNET,Neuroendocrine Tumor of Any Primary,SOLID>OTHER>CAP>CAPNET
+CAPNUTM,NUT Midline Carcinoma of Any Primary,SOLID>OTHER>CAP>CAPNUTM
+CAPYST,Yolk Sac Tumor of Any Primary,SOLID>OTHER>CAP>CAPYST
+CUP,Cancer of Unknown Primary,SOLID>OTHER>CUP
+ACN,"Acinar Cell Carcinoma, NOS",SOLID>OTHER>CUP>ACN
+ADNOS,"Adenocarcinoma, NOS",SOLID>OTHER>CUP>ADNOS
+CUPNOS,"Cancer of Unknown Primary, NOS",SOLID>OTHER>CUP>CUPNOS
+NECNOS,"Neuroendocrine Carcinoma, NOS",SOLID>OTHER>CUP>NECNOS
+NETNOS,"Neuroendocrine Tumor, NOS",SOLID>OTHER>CUP>NETNOS
+PDC,"Poorly Differentiated Carcinoma, NOS",SOLID>OTHER>CUP>PDC
+SCCNOS,"Squamous Cell Carcinoma, NOS",SOLID>OTHER>CUP>SCCNOS
+SCUP,Small Cell Carcinoma of Unknown Primary,SOLID>OTHER>CUP>SCUP
+UDMN,Undifferentiated Malignant Neoplasm,SOLID>OTHER>CUP>UDMN
+EGCT,Extra Gonadal Germ Cell Tumor,SOLID>OTHER>EGCT
+MIXED,Mixed Cancer Types,SOLID>OTHER>MIXED
+UNCMAL,Neoplasia of Uncertain Malignacy,SOLID>OTHER>UNCMAL
+OVARY,Ovary/Fallopian Tube,SOLID>OVARY
+OGCT,Ovarian Germ Cell Tumor,SOLID>OVARY>OGCT
+ODYS,Dysgerminoma,SOLID>OVARY>OGCT>ODYS
+OEC,Embryonal Carcinoma,SOLID>OVARY>OGCT>OEC
+OIMT,"Immature Teratoma, Ovary",SOLID>OVARY>OGCT>OIMT
+OMGCT,"Mixed Germ Cell Tumor, Ovary",SOLID>OVARY>OGCT>OMGCT
+OMT,"Mature Teratoma, Ovary",SOLID>OVARY>OGCT>OMT
+OPE,Polyembryoma,SOLID>OVARY>OGCT>OPE
+OYST,"Yolk Sac Tumor, Ovary",SOLID>OVARY>OGCT>OYST
+OOVC,"Ovarian Cancer, Other",SOLID>OVARY>OOVC
+HGONEC,High-Grade Neuroendocrine Carcinoma of the Ovary,SOLID>OVARY>OOVC>HGONEC
+HGSFT,High-Grade Serous Fallopian Tube Cancer,SOLID>OVARY>OOVC>HGSFT
+OCNOS,"Ovarian Choriocarcinoma, NOS",SOLID>OVARY>OOVC>OCNOS
+OVT,Ovarian Epithelial Tumor,SOLID>OVARY>OVT
+BTOV,Brenner Tumor,SOLID>OVARY>OVT>BTOV
+BTBEOV,"Brenner Tumor, Benign",SOLID>OVARY>OVT>BTOV>BTBEOV
+BTBOV,"Brenner Tumor, Borderline",SOLID>OVARY>OVT>BTOV>BTBOV
+BTMOV,"Brenner Tumor, Malignant",SOLID>OVARY>OVT>BTOV>BTMOV
+CCBOV,Clear Cell Borderline Ovarian Tumor,SOLID>OVARY>OVT>CCBOV
+CCOV,Clear Cell Ovarian Cancer,SOLID>OVARY>OVT>CCOV
+EBOV,Endometrioid Borderlin Ovarian Tumor,SOLID>OVARY>OVT>EBOV
+EOV,Endometrioid Ovarian Cancer,SOLID>OVARY>OVT>EOV
+MBOV,Mucinous Borderline Ovarian Tumor,SOLID>OVARY>OVT>MBOV
+MOV,Mucinous Ovarian Cancer,SOLID>OVARY>OVT>MOV
+MXOV,Mixed Ovarian Carcinoma,SOLID>OVARY>OVT>MXOV
+OCS,Ovarian Carcinosarcoma/Malignant Mixed Mesodermal Tumor,SOLID>OVARY>OVT>OCS
+OSMAD,Ovarian Seromucinous Adenoma,SOLID>OVARY>OVT>OSMAD
+OSMBT,Ovarian Seromucinous Borderline Tumor,SOLID>OVARY>OVT>OSMBT
+OSMCA,Ovarian Seromucinous Carcinoma,SOLID>OVARY>OVT>OSMCA
+SBMOV,"Serous Borderline Ovarian Tumor, Micropapillary",SOLID>OVARY>OVT>SBMOV
+SBOV,Serous Borderline Ovarian Tumor,SOLID>OVARY>OVT>SBOV
+SCCO,Small Cell Carcinoma of the Ovary,SOLID>OVARY>OVT>SCCO
+SOC,Serous Ovarian Cancer,SOLID>OVARY>OVT>SOC
+HGSOC,High-Grade Serous Ovarian Cancer,SOLID>OVARY>OVT>SOC>HGSOC
+LGSOC,Low-Grade Serous Ovarian Cancer,SOLID>OVARY>OVT>SOC>LGSOC
+SCST,Sex Cord Stromal Tumor,SOLID>OVARY>SCST
+FT,Fibrothecoma,SOLID>OVARY>SCST>FT
+GRCT,Granulosa Cell Tumor,SOLID>OVARY>SCST>GRCT
+OGBL,Gonadoblastoma,SOLID>OVARY>SCST>OGBL
+SCT,"Steroid Cell Tumor, NOS",SOLID>OVARY>SCST>SCT
+SLCT,Sertoli-Leydig Cell Tumor,SOLID>OVARY>SCST>SLCT
+PANCREAS,Pancreas,SOLID>PANCREAS
+PAAC,Acinar Cell Carcinoma of the Pancreas,SOLID>PANCREAS>PAAC
+PAAD,Pancreatic Adenocarcinoma,SOLID>PANCREAS>PAAD
+PAADNE,Pancreatic Adenocarcinoma with Neuroendocrine Differentiation,SOLID>PANCREAS>PAAD>PAADNE
+PAASC,Adenosquamous Carcinoma of the Pancreas,SOLID>PANCREAS>PAASC
+PACT,Cystic Tumor of the Pancreas,SOLID>PANCREAS>PACT
+IOPN,Intraductal Oncocytic Papillary Neoplasm,SOLID>PANCREAS>PACT>IOPN
+IPMN,Intraductal Papillary Mucinous Neoplasm,SOLID>PANCREAS>PACT>IPMN
+ITPN,Intraductal Tubulopapillary Neoplasm,SOLID>PANCREAS>PACT>ITPN
+MCN,Mucinous Cystic Neoplasm,SOLID>PANCREAS>PACT>MCN
+PSC,Serous Cystadenoma of the Pancreas,SOLID>PANCREAS>PACT>PSC
+PAMINEN,Pancreatic Mixed Neuroendocrine Non-Neuroendocrine Neoplasia,SOLID>PANCREAS>PAMINEN
+PANEC,Pancreatic Neuroendocrine Carcinoma,SOLID>PANCREAS>PANEC
+PANET,Pancreatic Neuroendocrine Tumor,SOLID>PANCREAS>PANET
+PB,Pancreatoblastoma,SOLID>PANCREAS>PB
+SPN,Solid Pseudopapillary Neoplasm of the Pancreas,SOLID>PANCREAS>SPN
+UCP,Undifferentiated Carcinoma of the Pancreas,SOLID>PANCREAS>UCP
+OSGCT,Osteoclastic Giant Cell Tumor,SOLID>PANCREAS>UCP>OSGCT
+PENIS,Penis,SOLID>PENIS
+PSCC,Penile Squamous Cell Carcinoma,SOLID>PENIS>PSCC
+BPSCC,Basaloid Penile Squamous Cell Carcinoma,SOLID>PENIS>PSCC>BPSCC
+VPSCC,Verrucous Penile Squamous Cell Carcinoma,SOLID>PENIS>PSCC>VPSCC
+WPSCC,Warty Penile Squamous Cell Carcinoma,SOLID>PENIS>PSCC>WPSCC
+PERITONEUM,Peritoneum,SOLID>PERITONEUM
+PEMESO,Peritoneal Mesothelioma,SOLID>PERITONEUM>PEMESO
+PSEC,Peritoneal Serous Carcinoma,SOLID>PERITONEUM>PSEC
+PLEURA,Pleura,SOLID>PLEURA
+PLMESO,Pleural Mesothelioma,SOLID>PLEURA>PLMESO
+PLBMESO,"Pleural Mesothelioma, Biphasic Type",SOLID>PLEURA>PLMESO>PLBMESO
+PLEMESO,"Pleural Mesothelioma, Epithelioid Type",SOLID>PLEURA>PLMESO>PLEMESO
+PLSMESO,"Pleural Mesothelioma, Sarcomatoid Type",SOLID>PLEURA>PLMESO>PLSMESO
+PNS,Peripheral Nervous System,SOLID>PNS
+GN,Ganglioneuroma,SOLID>PNS>GN
+GNBL,Ganglioneuroblastoma,SOLID>PNS>GNBL
+NBL,Neuroblastoma,SOLID>PNS>NBL
+NST,Nerve Sheath Tumor,SOLID>PNS>NST
+GCSCHW,Granular Cell Tumor,SOLID>PNS>NST>GCSCHW
+MPNST,Malignant Peripheral Nerve Sheath Tumor,SOLID>PNS>NST>MPNST
+NFIB,Neurofibroma,SOLID>PNS>NST>NFIB
+SCHW,Schwannoma,SOLID>PNS>NST>SCHW
+CSCHW,Cellular Schwannoma,SOLID>PNS>NST>SCHW>CSCHW
+MSCHW,Melanotic Schwannoma,SOLID>PNS>NST>SCHW>MSCHW
+PROSTATE,Prostate,SOLID>PROSTATE
+BCCP,Basal Cell Carcinoma of Prostate,SOLID>PROSTATE>BCCP
+PRAD,Prostate Adenocarcinoma,SOLID>PROSTATE>PRAD
+PRADNE,Prostate Adenocarcinoma with Neuroendocrine Differentiation,SOLID>PROSTATE>PRAD>PRADNE
+PRNE,Prostate Neuroendocrine Carcinoma,SOLID>PROSTATE>PRNE
+PRSC,Prostate Squamous Cell Carcinoma,SOLID>PROSTATE>PRSC
+PRSCC,Prostate Small Cell Carcinoma,SOLID>PROSTATE>PRSCC
+SKIN,Skin,SOLID>SKIN
+ADPA,Aggressive Digital Papillary Adenocarcinoma,SOLID>SKIN>ADPA
+AECA,Sweat Gland Carcinoma/Apocrine Eccrine Carcinoma,SOLID>SKIN>AECA
+AFX,Atypical Fibroxanthoma,SOLID>SKIN>AFX
+AN,Atypical Nevus,SOLID>SKIN>AN
+BCC,Basal Cell Carcinoma,SOLID>SKIN>BCC
+CSCC,Cutaneous Squamous Cell Carcinoma,SOLID>SKIN>CSCC
+DF,Dermatofibroma,SOLID>SKIN>DF
+DFSP,Dermatofibrosarcoma Protuberans,SOLID>SKIN>DFSP
+DTE,Desmoplastic Trichoepithelioma,SOLID>SKIN>DTE
+EMPD,Extramammary Paget Disease,SOLID>SKIN>EMPD
+EMPSGC,Endocrine Mucin Producing Sweat Gland Carcinoma,SOLID>SKIN>EMPSGC
+MAC,Microcystic Adnexal Carcinoma,SOLID>SKIN>MAC
+MCC,Merkel Cell Carcinoma,SOLID>SKIN>MCC
+MEL,Melanoma,SOLID>SKIN>MEL
+ACRM,Acral Melanoma,SOLID>SKIN>MEL>ACRM
+DESM,Desmoplastic Melanoma,SOLID>SKIN>MEL>DESM
+MUP,Melanoma of Unknown Primary,SOLID>SKIN>MEL>MUP
+SKCM,Cutaneous Melanoma,SOLID>SKIN>MEL>SKCM
+SKCN,Congenital Nevus,SOLID>SKIN>MEL>SKCN
+SKLMM,Lentigo Maligna Melanoma,SOLID>SKIN>MEL>SKLMM
+SPZM,Spitzoid Melanoma,SOLID>SKIN>MEL>SPZM
+POCA,Porocarcinoma/Spiroadenocarcinoma,SOLID>SKIN>POCA
+PORO,Poroma/Acrospiroma,SOLID>SKIN>PORO
+PPCT,Proliferating Pilar Cystic Tumor,SOLID>SKIN>PPCT
+SEBA,Sebaceous Carcinoma,SOLID>SKIN>SEBA
+SGAD,Sweat Gland Adenocarcinoma,SOLID>SKIN>SGAD
+SKAC,Skin Adnexal Carcinoma,SOLID>SKIN>SKAC
+SPIR,Spiroma/Spiradenoma,SOLID>SKIN>SPIR
+SOFT_TISSUE,Soft Tissue,SOLID>SOFT_TISSUE
+AA,Aggressive Angiomyxoma,SOLID>SOFT_TISSUE>AA
+AFH,Angiomatoid Fibrous Histiocytoma,SOLID>SOFT_TISSUE>AFH
+ALT,Atypical Lipomatous Tumor,SOLID>SOFT_TISSUE>ALT
+ANGS,Angiosarcoma,SOLID>SOFT_TISSUE>ANGS
+ASPS,Alveolar Soft Part Sarcoma,SOLID>SOFT_TISSUE>ASPS
+CCS,Clear Cell Sarcoma,SOLID>SOFT_TISSUE>CCS
+DCS,Dendritic Cell Sarcoma,SOLID>SOFT_TISSUE>DCS
+HDCS,Histiocytic Dendritic Cell Sarcoma,SOLID>SOFT_TISSUE>DCS>HDCS
+DES,Desmoid/Aggressive Fibromatosis,SOLID>SOFT_TISSUE>DES
+DSRCT,Desmoplastic Small-Round-Cell Tumor,SOLID>SOFT_TISSUE>DSRCT
+EHAE,Epithelioid Hemangioendothelioma,SOLID>SOFT_TISSUE>EHAE
+EPIS,Epithelioid Sarcoma,SOLID>SOFT_TISSUE>EPIS
+PTES,Proximal-Type Epithelioid Sarcoma,SOLID>SOFT_TISSUE>EPIS>PTES
+ESST,Ewing Sarcoma of Soft Tissue,SOLID>SOFT_TISSUE>ESST
+FIBS,Fibrosarcoma,SOLID>SOFT_TISSUE>FIBS
+SEF,Sclerosing Epithelioid Fibrosarcoma,SOLID>SOFT_TISSUE>FIBS>SEF
+GCTNOS,"Giant Cell Tumor, NOS",SOLID>SOFT_TISSUE>GCTNOS
+GIST,Gastrointestinal Stromal Tumor,SOLID>SOFT_TISSUE>GIST
+GS,Glomangiosarcoma,SOLID>SOFT_TISSUE>GS
+HAENOS,"Hemangioendothelioma, NOS",SOLID>SOFT_TISSUE>HAENOS
+HEMA,Hemangioma,SOLID>SOFT_TISSUE>HEMA
+IFS,Infantile Fibrosarcoma,SOLID>SOFT_TISSUE>IFS
+IMS,Myofibromatosis,SOLID>SOFT_TISSUE>IMS
+IMT,Inflammatory Myofibroblastic Tumor,SOLID>SOFT_TISSUE>IMT
+INTS,Intimal Sarcoma,SOLID>SOFT_TISSUE>INTS
+LGFMS,Low-Grade Fibromyxoid Sarcoma,SOLID>SOFT_TISSUE>LGFMS
+LIPO,Liposarcoma,SOLID>SOFT_TISSUE>LIPO
+DDLS,Dedifferentiated Liposarcoma,SOLID>SOFT_TISSUE>LIPO>DDLS
+MRLS,Myxoid/Round-Cell Liposarcoma,SOLID>SOFT_TISSUE>LIPO>MRLS
+PLLS,Pleomorphic Liposarcoma,SOLID>SOFT_TISSUE>LIPO>PLLS
+WDLS,Well-Differentiated Liposarcoma,SOLID>SOFT_TISSUE>LIPO>WDLS
+LM,Leiomyoma,SOLID>SOFT_TISSUE>LM
+LMS,Leiomyosarcoma,SOLID>SOFT_TISSUE>LMS
+MF,Myofibroma,SOLID>SOFT_TISSUE>MF
+MFH,Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma,SOLID>SOFT_TISSUE>MFH
+MFS,Myxofibrosarcoma,SOLID>SOFT_TISSUE>MFS
+MGST,Malignant Glomus Tumor,SOLID>SOFT_TISSUE>MGST
+MPC,Myopericytoma,SOLID>SOFT_TISSUE>MPC
+MYXO,Myxoma,SOLID>SOFT_TISSUE>MYXO
+OFMT,Ossifying Fibromyxoid Tumor,SOLID>SOFT_TISSUE>MYXO>OFMT
+PECOMA,Perivascular Epithelioid Cell Tumor,SOLID>SOFT_TISSUE>PECOMA
+PGNG,Paraganglioma,SOLID>SOFT_TISSUE>PGNG
+PMHE,Pseudomyogenic Hemangioendothelioma,SOLID>SOFT_TISSUE>PMHE
+RAS,Radiation-Associated Sarcoma,SOLID>SOFT_TISSUE>RAS
+RCSNOS,"Round Cell Sarcoma, NOS",SOLID>SOFT_TISSUE>RCSNOS
+RMS,Rhabdomyosarcoma,SOLID>SOFT_TISSUE>RMS
+ARMS,Alveolar Rhabdomyosarcoma,SOLID>SOFT_TISSUE>RMS>ARMS
+ERMS,Embryonal Rhabdomyosarcoma,SOLID>SOFT_TISSUE>RMS>ERMS
+PLRMS,Pleomorphic Rhabdomyosarcoma,SOLID>SOFT_TISSUE>RMS>PLRMS
+SCRMS,Spindle Cell Rhabdomyosarcoma,SOLID>SOFT_TISSUE>RMS>SCRMS
+SCSRMS,Spindle Cell/Sclerosing Rhabdomyosarcoma,SOLID>SOFT_TISSUE>RMS>SCSRMS
+SARCNOS,"Sarcoma, NOS",SOLID>SOFT_TISSUE>SARCNOS
+SARCTFCP2,Sarcoma with TFCP2-fusions,SOLID>SOFT_TISSUE>SARCTFCP2
+SCSARC,Undifferentiated Spindle Cell Sarcoma,SOLID>SOFT_TISSUE>SCSARC
+SFT,Solitary Fibrous Tumor/Hemangiopericytoma,SOLID>SOFT_TISSUE>SFT
+STMYEC,Soft Tissue Myoepithelial Carcinoma,SOLID>SOFT_TISSUE>STMYEC
+SYNS,Synovial Sarcoma,SOLID>SOFT_TISSUE>SYNS
+TGCT,Tenosynovial Giant Cell Tumor Diffuse Type,SOLID>SOFT_TISSUE>TGCT
+STOMACH,Esophagus/Stomach,SOLID>STOMACH
+EGC,Esophagogastric Adenocarcinoma,SOLID>STOMACH>EGC
+ESCA,Esophageal Adenocarcinoma,SOLID>STOMACH>EGC>ESCA
+GEJ,Adenocarcinoma of the Gastroesophageal Junction,SOLID>STOMACH>EGC>GEJ
+GRC,Gastric Remnant Adenocarcinoma,SOLID>STOMACH>EGC>GRC
+SRCCE,Esophageal Signet Ring Cell Carcinoma,SOLID>STOMACH>EGC>SRCCE
+STAD,Stomach Adenocarcinoma,SOLID>STOMACH>EGC>STAD
+DSTAD,Diffuse Type Stomach Adenocarcinoma,SOLID>STOMACH>EGC>STAD>DSTAD
+ISTAD,Intestinal Type Stomach Adenocarcinoma,SOLID>STOMACH>EGC>STAD>ISTAD
+MSTAD,Mucinous Stomach Adenocarcinoma,SOLID>STOMACH>EGC>STAD>MSTAD
+PSTAD,Papillary Stomach Adenocarcinoma,SOLID>STOMACH>EGC>STAD>PSTAD
+TSTAD,Tubular Stomach Adenocarcinoma,SOLID>STOMACH>EGC>STAD>TSTAD
+STAS,Adenosquamous Carcinoma of the Stomach,SOLID>STOMACH>EGC>STAS
+STSC,Small Cell Carcinoma of the Stomach,SOLID>STOMACH>EGC>STSC
+USTAD,Undifferentiated Stomach Adenocarcinoma,SOLID>STOMACH>EGC>USTAD
+SPDAC,Poorly Differentiated Carcinoma of the Stomach,SOLID>STOMACH>EGC>USTAD>SPDAC
+SSRCC,Signet Ring Cell Carcinoma of the Stomach,SOLID>STOMACH>EGC>USTAD>SSRCC
+EPDCA,Esophageal Poorly Differentiated Carcinoma,SOLID>STOMACH>EPDCA
+ESCC,Esophageal Squamous Cell Carcinoma,SOLID>STOMACH>ESCC
+ESMM,Mucosal Melanoma of the Esophagus,SOLID>STOMACH>ESMM
+GINETES,Gastrointestinal Neuroendocrine Tumors of the Esophagus/Stomach,SOLID>STOMACH>GINETES
+HGNEE,High-Grade Neuroendocrine Carcinoma of the Esophagus,SOLID>STOMACH>GINETES>HGNEE
+HGNES,High-Grade Neuroendocrine Carcinoma of the Stomach,SOLID>STOMACH>GINETES>HGNES
+SWDNET,Well-Differentiated Neuroendocrine Tumors of the Stomach,SOLID>STOMACH>GINETES>SWDNET
+SMN,"Smooth Muscle Neoplasm, NOS",SOLID>STOMACH>SMN
+TESTIS,Testis,SOLID>TESTIS
+NSGCT,Non-Seminomatous Germ Cell Tumor,SOLID>TESTIS>NSGCT
+EMBCA,Embryonal Carcinoma,SOLID>TESTIS>NSGCT>EMBCA
+GCTSTM,Germ Cell Tumor with Somatic-Type Malignancy,SOLID>TESTIS>NSGCT>GCTSTM
+MGCT,"Mixed Germ Cell Tumor, Testis",SOLID>TESTIS>NSGCT>MGCT
+TCCA,Choriocarcinoma,SOLID>TESTIS>NSGCT>TCCA
+TT,"Teratoma, Testis",SOLID>TESTIS>NSGCT>TT
+TYST,"Yolk Sac Tumor, Testis",SOLID>TESTIS>NSGCT>TYST
+SEM,Seminoma,SOLID>TESTIS>SEM
+TMESO,Testicular Mesothelioma,SOLID>TESTIS>TMESO
+TSCST,Sex Cord Stromal Tumor,SOLID>TESTIS>TSCST
+THYMUS,Thymus,SOLID>THYMUS
+TET,Thymic Epithelial Tumor,SOLID>THYMUS>TET
+THYC,Thymic Carcinoma,SOLID>THYMUS>TET>THYC
+THYM,Thymoma,SOLID>THYMUS>TET>THYM
+TNEC,Thymic Neuroendocrine Carcinoma,SOLID>THYMUS>TNEC
+TNET,Thymic Neuroendocrine Tumor,SOLID>THYMUS>TNET
+THYROID,Thyroid,SOLID>THYROID
+HTAT,Hyalinizing Trabecular Adenoma of the Thyroid,SOLID>THYROID>HTAT
+OAT,Oncocytic Adenoma of the Thyroid,SOLID>THYROID>OAT
+THAP,Anaplastic Thyroid Cancer,SOLID>THYROID>THAP
+THHC,Hurthle Cell Thyroid Cancer,SOLID>THYROID>THHC
+THME,Medullary Thyroid Cancer,SOLID>THYROID>THME
+THPD,Poorly Differentiated Thyroid Cancer,SOLID>THYROID>THPD
+WDTC,Well-Differentiated Thyroid Cancer,SOLID>THYROID>WDTC
+THFO,Follicular Thyroid Cancer,SOLID>THYROID>WDTC>THFO
+THPA,Papillary Thyroid Cancer,SOLID>THYROID>WDTC>THPA
+UTERUS,Uterus,SOLID>UTERUS
+GTD,Gestational Trophoblastic Disease,SOLID>UTERUS>GTD
+ETT,Epithelioid Trophoblastic Tumor,SOLID>UTERUS>GTD>ETT
+MP,Molar Pregnancy,SOLID>UTERUS>GTD>MP
+CHM,Complete Hydatidiform Mole,SOLID>UTERUS>GTD>MP>CHM
+IHM,Invasive Hydatidiform Mole,SOLID>UTERUS>GTD>MP>IHM
+PHM,Partial Hydatidiform Mole,SOLID>UTERUS>GTD>MP>PHM
+PSTT,Placental Site Trophoblastic Tumor,SOLID>UTERUS>GTD>PSTT
+UCCA,Choriocarcinoma,SOLID>UTERUS>GTD>UCCA
+OUTT,Other Uterine Tumor,SOLID>UTERUS>OUTT
+UCEC,Endometrial Carcinoma,SOLID>UTERUS>UCEC
+UASC,Uterine Adenosquamous Carcinoma,SOLID>UTERUS>UCEC>UASC
+UCCC,Uterine Clear Cell Carcinoma,SOLID>UTERUS>UCEC>UCCC
+UCS,Uterine Carcinosarcoma/Uterine Malignant Mixed Mullerian Tumor,SOLID>UTERUS>UCEC>UCS
+UDDC,Uterine Dedifferentiated Carcinoma,SOLID>UTERUS>UCEC>UDDC
+UEC,Uterine Endometrioid Carcinoma,SOLID>UTERUS>UCEC>UEC
+UMC,Uterine Mucinous Carcinoma,SOLID>UTERUS>UCEC>UMC
+UMEC,Uterine Mixed Endometrial Carcinoma,SOLID>UTERUS>UCEC>UMEC
+UMNC,Uterine Mesonephric Carcinoma,SOLID>UTERUS>UCEC>UMNC
+UNEC,Uterine Neuroendocrine Carcinoma,SOLID>UTERUS>UCEC>UNEC
+UPDC,Poorly Differentiated Carcinoma of the Uterus,SOLID>UTERUS>UCEC>UPDC
+USC,Uterine Serous Carcinoma/Uterine Papillary Serous Carcinoma,SOLID>UTERUS>UCEC>USC
+UUC,Uterine Undifferentiated Carcinoma,SOLID>UTERUS>UCEC>UUC
+USARC,Uterine Sarcoma/Mesenchymal,SOLID>UTERUS>USARC
+ESS,Endometrial Stromal Sarcoma,SOLID>UTERUS>USARC>ESS
+HGESS,High-Grade Endometrial Stromal Sarcoma,SOLID>UTERUS>USARC>ESS>HGESS
+LGESS,Low-Grade Endometrial Stromal Sarcoma,SOLID>UTERUS>USARC>ESS>LGESS
+OUSARC,"Uterine Sarcoma, Other",SOLID>UTERUS>USARC>OUSARC
+UAS,Uterine Adenosarcoma,SOLID>UTERUS>USARC>UAS
+UPECOMA,Uterine Perivascular Epithelioid Cell Tumor,SOLID>UTERUS>USARC>UPECOMA
+USMT,Uterine Smooth Muscle Tumor,SOLID>UTERUS>USARC>USMT
+UELMS,Uterine Epithelioid Leiomyosarcoma,SOLID>UTERUS>USARC>USMT>UELMS
+ULM,Uterine Leiomyoma,SOLID>UTERUS>USARC>USMT>ULM
+ULMS,Uterine Leiomyosarcoma,SOLID>UTERUS>USARC>USMT>ULMS
+UMLMS,Uterine Myxoid Leiomyosarcoma,SOLID>UTERUS>USARC>USMT>UMLMS
+USTUMP,Uterine Smooth Muscle Tumor of Uncertain Malignant Potential,SOLID>UTERUS>USARC>USMT>USTUMP
+UUS,Undifferentiated Uterine Sarcoma,SOLID>UTERUS>USARC>UUS
+VULVA,Vulva/Vagina,SOLID>VULVA
+VA,Vaginal Adenocarcinoma,SOLID>VULVA>VA
+VACC,Adenoid Cystic Carcinoma of the Vulva / Bartholini gland,SOLID>VULVA>VACC
+VGCT,Germ Cell Tumor of the Vulva,SOLID>VULVA>VGCT
+VDYS,Dysgerminoma,SOLID>VULVA>VGCT>VDYS
+VIMT,"Immature Teratoma, Vulva/Vagina",SOLID>VULVA>VGCT>VIMT
+VMGCT,"Mixed Germ Cell Tumor, Vulva",SOLID>VULVA>VGCT>VMGCT
+VMT,"Mature Teratoma, Vulva/Vagina",SOLID>VULVA>VGCT>VMT
+VOEC,Embryonal Carcinoma,SOLID>VULVA>VGCT>VOEC
+VPE,Polyembryoma,SOLID>VULVA>VGCT>VPE
+VYST,Yolk Sac Tumor,SOLID>VULVA>VGCT>VYST
+VMA,Mucinous Adenocarcinoma of the Vulva/Vagina,SOLID>VULVA>VMA
+VMM,Mucosal Melanoma of the Vulva/Vagina,SOLID>VULVA>VMM
+VPDC,Poorly Differentiated Vaginal Carcinoma,SOLID>VULVA>VPDC
+VSC,Squamous Cell Carcinoma of the Vulva/Vagina,SOLID>VULVA>VSC
+TESTIS_HEM,Hematologic Neoplasia of Testis,TESTIS_HEM
+TLYM,Testicular Lymphoma,TESTIS_HEM>TLYM
+UNKNOWN,Unknown,UNKNOWN
