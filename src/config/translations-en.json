@@ -1389,5 +1389,6 @@
   "zielgerichtete Substanzen": "Targeted substances",
   "Ösophagus: Adeno-Ca": "Esophagus: adenocarcinoma",
   "Ösophagus: Barrett-Ca": "Esophagus: Barrett carcinoma",
-  "Ösophagus: Plattenepithel-Ca": "Esophagus: squamous cell carcinoma"
+  "Ösophagus: Plattenepithel-Ca": "Esophagus: squamous cell carcinoma",
+  "Die OncoTree-Klassifikation (MSK) ist hierarchisch. Die Auswahl eines Eintrags mit % schließt alle Untergruppen ein, z.B. SOFT_TISSUE% sucht nach allen Weichteiltumoren.": "The OncoTree classification (MSK) is hierarchical. Selecting an entry with % includes all subgroups, e.g. SOFT_TISSUE% searches for all soft tissue tumors."
 }
