@@ -55,7 +55,7 @@
     "key": "tumor_entity",
     "name": "Tumorentität",
     "infoButtonText": [
-      "Ausgewählte Tumorentitäten, die nach Diagnosen (ICD-10-GM Version 2015) und Morphologien (ICD-O-3 Erste Revision 2014) in klinisch relevante Gruppen zusammengefasst sind."
+      "Ausgewählte Tumorentitäten, die nach Diagnosen (ICD-10-GM) und Morphologien (ICD-O-3 Zweite Revision 2019, zusätzlich ältere Codes der Ersten Revision 2014 und der Ausgabe 2003) in klinisch relevante Gruppen zusammengefasst sind."
     ],
     "childCategories": [
       {
@@ -139,6 +139,10 @@
                     {
                       "value": "morphology",
                       "name": "9450/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9393/3"
                     }
                   ]
                 ]
@@ -205,6 +209,56 @@
                     {
                       "value": "morphology",
                       "name": "9442/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9445/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:183:2",
+                "name": "Gliom o. n. A.",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C71.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C72.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9380/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:237:2",
+                "name": "Diffuses Mittelliniengliom, H3 K27-verändert",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C71.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C72.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9385/3"
                     }
                   ]
                 ]
@@ -397,6 +451,138 @@
                     {
                       "value": "morphology",
                       "name": "9538/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8815/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9539/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:261:2",
+                "name": "Meningeom – Grad I (gutartig)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D32.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9530/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9531/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9532/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9533/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9534/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9535/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9537/0"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:262:2",
+                "name": "Meningeom – Grad II / unsicheren Verhaltens",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D42.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9530/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9538/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9539/1"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:265:2",
+                "name": "Papillärer Tumor der Pinealisregion (Zirbeldrüse)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.3"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D44.5"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9395/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:186:2",
+                "name": "Olfaktorius-Neuroblastom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C30.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C31.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C71.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C72.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9522/3"
                     }
                   ]
                 ]
@@ -428,6 +614,22 @@
                     {
                       "value": "morphology",
                       "name": "9474/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9475/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9476/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9477/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9472/3"
                     }
                   ]
                 ]
@@ -467,6 +669,14 @@
                     {
                       "value": "morphology",
                       "name": "9501/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9478/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9502/3"
                     }
                   ]
                 ]
@@ -490,6 +700,211 @@
                     {
                       "value": "morphology",
                       "name": "9508/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:238:2",
+                "name": "Ependymom, RELA-Fusion-positiv",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C71.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9396/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:239:2",
+                "name": "Selläres Ependymom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D44.3"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9391/1"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:240:2",
+                "name": "DNT/Gangliozytom - Grad I",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D33.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9413/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9492/0"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:241:2",
+                "name": "Astroblastom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C71.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9430/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:242:2",
+                "name": "Hypophysentumoren – gutartig",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.1"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D35.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D44.3"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D44.4"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8272/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8271/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9582/0"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8290/0"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:273:2",
+                "name": "Hypophysentumoren – unsicheren Verhaltens",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.1"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D35.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D44.3"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D44.4"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9350/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9351/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9432/1"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:274:2",
+                "name": "Hypophysentumoren – maligne",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.1"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D35.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D44.3"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D44.4"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8272/3"
                     }
                   ]
                 ]
@@ -565,6 +980,35 @@
                 ]
               }
             ]
+          },
+          {
+            "key": "gesamt_neuro",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:206:2",
+                "name": "ZNS-Tumore gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C70.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C71.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C72.%"
+                    }
+                  ]
+                ]
+              }
+            ]
           }
         ]
       },
@@ -619,7 +1063,7 @@
                     },
                     {
                       "value": "diagnosis",
-                      "name": "C08%"
+                      "name": "C08.%"
                     }
                   ],
                   [
@@ -683,7 +1127,7 @@
               },
               {
                 "key": "urn:dktk:code:22:2",
-                "name": "Speicheldrüse: Adeno-Ca",
+                "name": "Speicheldrüsen-Ca",
                 "description": "",
                 "aggregatedValue": [
                   [
@@ -693,7 +1137,7 @@
                     },
                     {
                       "value": "diagnosis",
-                      "name": "C08%"
+                      "name": "C08.%"
                     }
                   ],
                   [
@@ -720,6 +1164,70 @@
                     {
                       "value": "morphology",
                       "name": "8340/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8147/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8430/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8500/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8550/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8013/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8020/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8041/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8082/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8310/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8410/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8502/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8525/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8562/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8941/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8980/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8982/3"
                     }
                   ]
                 ]
@@ -798,6 +1306,10 @@
                     {
                       "value": "morphology",
                       "name": "8082/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8083/3"
                     }
                   ]
                 ]
@@ -841,6 +1353,14 @@
                     {
                       "value": "morphology",
                       "name": "8072/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8085/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8086/3"
                     }
                   ]
                 ]
@@ -1027,6 +1547,190 @@
                     }
                   ]
                 ]
+              },
+              {
+                "key": "urn:dktk:code:184:2",
+                "name": "Kopf-Hals: Adenoid-zystisches Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C01"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C02.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C03.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C04.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C05.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C06.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C09.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C10.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C11.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C30.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C31.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C32.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8200/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:185:2",
+                "name": "Nasenhöhle/Nasennebenhöhle: Adeno-Ca und undifferenziertes Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C30.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C31.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8020/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8140/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8144/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9081/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8082/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:244:2",
+                "name": "Odontogene maligne Tumoren",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C41.0%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C41.1"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8980/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9270/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9302/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9330/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9341/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9341/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9310/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:245:2",
+                "name": "Ohr: Karzinome",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C30.1"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8070/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8420/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8200/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8430/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8140/3"
+                    }
+                  ]
+                ]
               }
             ]
           },
@@ -1106,6 +1810,95 @@
                     {
                       "value": "morphology",
                       "name": "8072/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_head-neck",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:207:2",
+                "name": "Kopf-Hals-Tumore gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C00.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C02.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C03.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C04.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C05.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C06.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C08.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C09.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C10.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C11.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C13.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C14.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C30.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C31.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C32.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C01"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C07"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C12"
                     }
                   ]
                 ]
@@ -1204,6 +1997,42 @@
                     {
                       "value": "morphology",
                       "name": "8052/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8144/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8256/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8257/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8261/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8262/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8263/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8265/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8481/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8551/3"
                     }
                   ]
                 ]
@@ -1425,6 +2254,10 @@
                     {
                       "value": "morphology",
                       "name": "8980/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8033/3"
                     }
                   ]
                 ]
@@ -1433,7 +2266,7 @@
           },
           {
             "key": "sclc",
-            "name": "SCLC (ohne neuroendokrines Ca",
+            "name": "SCLC (ohne neuroendokrines Ca)",
             "fieldType": "single-select",
             "type": "EQUALS",
             "criteria": [
@@ -1468,6 +2301,10 @@
                     {
                       "value": "morphology",
                       "name": "8073/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8042/3"
                     }
                   ]
                 ]
@@ -1476,13 +2313,13 @@
           },
           {
             "key": "neuro_ca",
-            "name": "Neuroendokrines Ca (ohne SCLC",
+            "name": "Neuroendokrines Ca (ohne SCLC)",
             "fieldType": "single-select",
             "type": "EQUALS",
             "criteria": [
               {
                 "key": "urn:dktk:code:44:2",
-                "name": "Neuroendocrines Ca (ohne SCLC)",
+                "name": "Neuroendokrines Ca (ohne SCLC)",
                 "description": "",
                 "aggregatedValue": [
                   [
@@ -1605,10 +2442,6 @@
                     {
                       "value": "morphology",
                       "name": "8585/3"
-                    },
-                    {
-                      "value": "morphology",
-                      "name": "8586/3"
                     }
                   ]
                 ]
@@ -1630,6 +2463,22 @@
                     {
                       "value": "diagnosis",
                       "name": "C45.0"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C45.1"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C45.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C45.7"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C45.9"
                     }
                   ],
                   [
@@ -1647,7 +2496,164 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9053/3 "
+                      "name": "9053/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "thymuskarzinom",
+            "name": "Thymuskarzinom",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:187:2",
+                "name": "Thymuskarzinom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C37"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8020/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8070/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8071/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8072/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8082/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8123/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8140/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8200/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8430/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8310/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8030/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8560/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8576/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8574/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8480/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8240/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8249/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8013/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8041/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8045/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8023/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8586/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_thoraxonkologie",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:208:2",
+                "name": "Lunge und Trachea gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C33"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C34.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:209:2",
+                "name": "Thymus, Mediastinum und Pleura gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C37"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C38.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C45.0"
                     }
                   ]
                 ]
@@ -1663,7 +2669,7 @@
         "childCategories": [
           {
             "key": "ösophagus",
-            "name": "Osophagus/Magenübergang-Ca, alle Gruppen",
+            "name": "Ösophagus/Magenübergang-Ca, alle Gruppen",
             "fieldType": "single-select",
             "type": "EQUALS",
             "criteria": [
@@ -1788,7 +2794,7 @@
                   [
                     {
                       "value": "diagnosis",
-                      "name": "C16.0 "
+                      "name": "C16.0"
                     }
                   ],
                   [
@@ -1827,6 +2833,14 @@
                     {
                       "value": "morphology",
                       "name": "8560/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8255/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8490/3"
                     }
                   ]
                 ]
@@ -1906,6 +2920,10 @@
                     {
                       "value": "morphology",
                       "name": "8490/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8255/3"
                     }
                   ]
                 ]
@@ -2154,6 +3172,22 @@
                     {
                       "value": "morphology",
                       "name": "8490/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8144/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8201/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8210/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8213/3"
                     }
                   ]
                 ]
@@ -2210,6 +3244,10 @@
                     {
                       "value": "diagnosis",
                       "name": "C22.0"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C22.%"
                     }
                   ],
                   [
@@ -2242,13 +3280,44 @@
               },
               {
                 "key": "urn:dktk:code:61:2",
-                "name": "Leber: CCC",
+                "name": "Leber: intrahepatisches CCC",
                 "description": "",
                 "aggregatedValue": [
                   [
                     {
                       "value": "diagnosis",
                       "name": "C22.1"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C22.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8160/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8161/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8162/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:269:2",
+                "name": "Gallenwege: perihiläres/extrahepatisches CCC",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C24.%"
                     }
                   ],
                   [
@@ -2325,6 +3394,25 @@
                     {
                       "value": "morphology",
                       "name": "8490/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:264:2",
+                "name": "Embryonales Sarkom der Leber",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C22.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8991/3"
                     }
                   ]
                 ]
@@ -2447,6 +3535,22 @@
                     {
                       "value": "morphology",
                       "name": "8971/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8158/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8242/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8035/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8552/3"
                     }
                   ]
                 ]
@@ -2584,6 +3688,18 @@
                     {
                       "value": "diagnosis",
                       "name": "C25.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C26.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C48.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C49.%"
                     }
                   ],
                   [
@@ -2594,6 +3710,10 @@
                     {
                       "value": "morphology",
                       "name": "8936/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8936/1"
                     }
                   ]
                 ]
@@ -2621,6 +3741,180 @@
                     {
                       "value": "morphology",
                       "name": "9699/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "appendix_tumore",
+            "name": "Appendix-Tumore",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:189:2",
+                "name": "Appendix: Becherzellkarzinom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C18.1"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8243/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:190:2",
+                "name": "Appendix: niedriggradige muzinöse Neoplasie (LAMN)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D37.3"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8480/1"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_gastro",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:210:2",
+                "name": "Ösophagus gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C15.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:211:2",
+                "name": "Magen gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C16.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:212:2",
+                "name": "Dünndarm gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C17.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:213:2",
+                "name": "Kolorektum gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C18.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C19"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C20"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:214:2",
+                "name": "Anus gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C21.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:215:2",
+                "name": "Leber und Gallenwege gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C22.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C23"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C24.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:216:2",
+                "name": "Pankreas gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C25.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:217:2",
+                "name": "Verdauungsorgane, ungenau bezeichnet gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C26.%"
                     }
                   ]
                 ]
@@ -2739,6 +4033,30 @@
                     {
                       "value": "morphology",
                       "name": "8543/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8507/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8509/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8983/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8571/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8572/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8575/3"
                     }
                   ]
                 ]
@@ -2782,6 +4100,33 @@
                     {
                       "value": "morphology",
                       "name": "8522/2"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8509/2"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8519/2"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:191:2",
+                "name": "Mamma: maligner Phylloides-Tumor",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C50.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9020/3"
                     }
                   ]
                 ]
@@ -2808,11 +4153,11 @@
                   [
                     {
                       "value": "morphology",
-                      "name": "8051/3    "
+                      "name": "8051/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "8052/3   "
+                      "name": "8052/3"
                     },
                     {
                       "value": "morphology",
@@ -2820,11 +4165,11 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "8076/3     "
+                      "name": "8076/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "8082/3  "
+                      "name": "8082/3"
                     },
                     {
                       "value": "morphology",
@@ -2864,7 +4209,7 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "8490/3   "
+                      "name": "8490/3"
                     },
                     {
                       "value": "morphology",
@@ -2876,7 +4221,71 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9110/3       "
+                      "name": "9110/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8071/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8072/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8085/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8013/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8015/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8020/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8041/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8054/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8083/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8144/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8240/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8244/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8249/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8263/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8482/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8574/3"
                     }
                   ]
                 ]
@@ -2911,11 +4320,11 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "8382/3     "
+                      "name": "8382/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "8383/3     "
+                      "name": "8383/3"
                     },
                     {
                       "value": "morphology",
@@ -2936,6 +4345,26 @@
                     {
                       "value": "morphology",
                       "name": "8570/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8013/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8020/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8041/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8240/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8323/3"
                     }
                   ]
                 ]
@@ -2983,6 +4412,38 @@
                     {
                       "value": "morphology",
                       "name": "8083/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8051/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8090/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8120/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8140/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8200/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8542/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8560/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8054/3"
                     }
                   ]
                 ]
@@ -3033,15 +4494,15 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "8310/3  "
+                      "name": "8310/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "8380/3  "
+                      "name": "8380/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "8384/3  "
+                      "name": "8384/3"
                     },
                     {
                       "value": "morphology",
@@ -3072,11 +4533,11 @@
                   [
                     {
                       "value": "morphology",
-                      "name": "8805/3 "
+                      "name": "8805/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "8890/3   "
+                      "name": "8890/3"
                     },
                     {
                       "value": "morphology",
@@ -3084,7 +4545,7 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "8931/3  "
+                      "name": "8931/3"
                     },
                     {
                       "value": "morphology",
@@ -3092,7 +4553,7 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "8934/3 "
+                      "name": "8934/3"
                     },
                     {
                       "value": "morphology",
@@ -3101,6 +4562,95 @@
                     {
                       "value": "morphology",
                       "name": "8980/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8714/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8891/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8896/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8900/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:246:2",
+                "name": "Zervix: HSIL und Adenocarcinoma in situ",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D06.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8070/2"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8077/2"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8140/2"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:247:2",
+                "name": "Trophoblastische Tumoren – maligne",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C58"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9100/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9105/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:275:2",
+                "name": "Trophoblastische Tumoren – unsicheren Verhaltens",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D39.2"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9100/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9104/1"
                     }
                   ]
                 ]
@@ -3122,6 +4672,10 @@
                     {
                       "value": "diagnosis",
                       "name": "C56"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C57.0"
                     }
                   ],
                   [
@@ -3156,6 +4710,30 @@
                     {
                       "value": "morphology",
                       "name": "8470/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8140/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8480/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8020/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8070/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8474/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8313/3"
                     }
                   ]
                 ]
@@ -3199,6 +4777,220 @@
                     {
                       "value": "morphology",
                       "name": "9090/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8470/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8631/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8634/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8670/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:248:2",
+                "name": "Ovar: Borderline-Tumoren",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D39.1"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8313/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8442/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8444/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8462/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8463/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8472/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8473/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8474/1"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:276:2",
+                "name": "Ovar: seröser Borderline-Tumor, mikropapillär (in situ)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D07.3"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8460/2"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:249:2",
+                "name": "Ovar: Keimstrang-Stromatumor - unsicheren Verhaltens",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D39.1"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8590/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8594/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8622/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8623/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8631/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8634/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8640/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9073/1"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_gny",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:218:2",
+                "name": "Mamma gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C50.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:219:2",
+                "name": "Vulva und Vagina gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C51.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C52"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:220:2",
+                "name": "Zervix gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C53.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:221:2",
+                "name": "Uterus gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C54.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C55"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:222:2",
+                "name": "Ovar, Tube und Adnexe gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C56"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C57.%"
                     }
                   ]
                 ]
@@ -3328,6 +5120,10 @@
                     {
                       "value": "morphology",
                       "name": "8560/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8054/3"
                     }
                   ]
                 ]
@@ -3657,6 +5453,10 @@
                     {
                       "value": "morphology",
                       "name": "8320/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8311/3"
                     }
                   ]
                 ]
@@ -3841,6 +5641,126 @@
                     {
                       "value": "morphology",
                       "name": "8560/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8054/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8122/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:250:2",
+                "name": "Harnblase: Urothel-Ca in situ oder nicht-invasiv papillär",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D09.0"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8120/2"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8130/2"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_oru",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:223:2",
+                "name": "Penis gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C60.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:224:2",
+                "name": "Prostata gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C61"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:225:2",
+                "name": "Hoden und weitere männliche Genitalorgane gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C62.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C63.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:226:2",
+                "name": "Niere gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C64"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:227:2",
+                "name": "Nierenbecken, Ureter und Harnblase gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C65"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C66"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C67.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C68.%"
                     }
                   ]
                 ]
@@ -3851,8 +5771,8 @@
       },
       {
         "fieldType": "group",
-        "name": "Dermatologische Onkologie",
         "key": "dema",
+        "name": "Dermatologische Onkologie",
         "childCategories": [
           {
             "key": "malignes_melanom",
@@ -3998,7 +5918,7 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "8772/3 "
+                      "name": "8772/3"
                     },
                     {
                       "value": "morphology",
@@ -4029,7 +5949,7 @@
                   [
                     {
                       "value": "morphology",
-                      "name": "8720/2 "
+                      "name": "8720/2"
                     },
                     {
                       "value": "morphology",
@@ -4106,10 +6026,6 @@
                     },
                     {
                       "value": "diagnosis",
-                      "name": "C43.%"
-                    },
-                    {
-                      "value": "diagnosis",
                       "name": "C51.%"
                     },
                     {
@@ -4127,10 +6043,6 @@
                     {
                       "value": "diagnosis",
                       "name": "C63.2"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C69.%"
                     }
                   ],
                   [
@@ -4279,6 +6191,10 @@
                     {
                       "value": "morphology",
                       "name": "8084/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8054/3"
                     }
                   ]
                 ]
@@ -4322,6 +6238,10 @@
                     {
                       "value": "morphology",
                       "name": "8081/2"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8409/2"
                     }
                   ]
                 ]
@@ -4437,6 +6357,18 @@
                     {
                       "value": "morphology",
                       "name": "8574/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8406/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8100/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8200/3"
                     }
                   ]
                 ]
@@ -4461,10 +6393,6 @@
                     },
                     {
                       "value": "diagnosis",
-                      "name": "C46%"
-                    },
-                    {
-                      "value": "diagnosis",
                       "name": "C51.%"
                     },
                     {
@@ -4474,6 +6402,10 @@
                     {
                       "value": "diagnosis",
                       "name": "C63.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C46.%"
                     }
                   ],
                   [
@@ -4659,6 +6591,62 @@
                     {
                       "value": "morphology",
                       "name": "9718/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9718/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9725/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:266:2",
+                "name": "Kutane lymphoproliferative Erkrankung – unsicheren Verhaltens",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D47.7"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9709/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9725/1"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_dema",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:228:2",
+                "name": "Haut gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C43.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C44.%"
                     }
                   ]
                 ]
@@ -4704,19 +6692,19 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9814/3 "
+                      "name": "9814/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9815/3 "
+                      "name": "9815/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9816/3 "
+                      "name": "9816/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9817/3 "
+                      "name": "9817/3"
                     },
                     {
                       "value": "morphology",
@@ -4728,11 +6716,15 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9836/3 "
+                      "name": "9836/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9837/3 "
+                      "name": "9837/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9819/3"
                     }
                   ]
                 ]
@@ -4751,7 +6743,11 @@
                   [
                     {
                       "value": "morphology",
-                      "name": "9826/3 "
+                      "name": "9826/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9687/3"
                     }
                   ]
                 ]
@@ -4788,6 +6784,10 @@
                     {
                       "value": "diagnosis",
                       "name": "C91.6%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C91.7"
                     }
                   ],
                   [
@@ -4832,6 +6832,29 @@
                     }
                   ]
                 ]
+              },
+              {
+                "key": "urn:dktk:code:253:2",
+                "name": "Leukämie o. n. A.",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C95.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9800/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9801/3"
+                    }
+                  ]
+                ]
               }
             ]
           },
@@ -4871,7 +6894,7 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9809/3 "
+                      "name": "9809/3"
                     }
                   ]
                 ]
@@ -4925,6 +6948,18 @@
                     {
                       "value": "diagnosis",
                       "name": "C94.7%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C92.3"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C94.4"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C94.6"
                     }
                   ],
                   [
@@ -4938,23 +6973,23 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9865/3 "
+                      "name": "9865/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9867/3 "
+                      "name": "9867/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9869/3 "
+                      "name": "9869/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9870/3 "
+                      "name": "9870/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9871/3 "
+                      "name": "9871/3"
                     },
                     {
                       "value": "morphology",
@@ -4962,39 +6997,71 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9873/3 "
+                      "name": "9873/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9874/3 "
+                      "name": "9874/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9891/3 "
+                      "name": "9891/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9895/3 "
+                      "name": "9895/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9896/3 "
+                      "name": "9896/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9897/3 "
+                      "name": "9897/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9910/3 "
+                      "name": "9910/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9911/3 "
+                      "name": "9911/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9920/3 "
+                      "name": "9920/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9877/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9878/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9879/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9912/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9860/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9898/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9930/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9931/3"
                     }
                   ]
                 ]
@@ -5013,7 +7080,7 @@
                   [
                     {
                       "value": "morphology",
-                      "name": "9866/3 "
+                      "name": "9866/3"
                     }
                   ]
                 ]
@@ -5031,6 +7098,10 @@
                     {
                       "value": "diagnosis",
                       "name": "C92.2%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C92.9"
                     }
                   ],
                   [
@@ -5127,6 +7198,30 @@
                     {
                       "value": "diagnosis",
                       "name": "D47.5"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C96.7"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D47.4"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C94.6"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C92.0"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C91.0"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C83.5"
                     }
                   ],
                   [
@@ -5153,6 +7248,14 @@
                     {
                       "value": "morphology",
                       "name": "9967/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9968/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9975/3"
                     }
                   ]
                 ]
@@ -5195,7 +7298,7 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9982/3 "
+                      "name": "9982/3"
                     },
                     {
                       "value": "morphology",
@@ -5207,11 +7310,11 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9985/3 "
+                      "name": "9985/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9986/3 "
+                      "name": "9986/3"
                     },
                     {
                       "value": "morphology",
@@ -5219,11 +7322,11 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9989/3 "
+                      "name": "9989/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9991/3 "
+                      "name": "9991/3"
                     },
                     {
                       "value": "morphology",
@@ -5236,6 +7339,10 @@
                     {
                       "value": "morphology",
                       "name": "9946/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9993/3"
                     }
                   ]
                 ]
@@ -5275,10 +7382,6 @@
                     {
                       "value": "morphology",
                       "name": "9734/3"
-                    },
-                    {
-                      "value": "morphology",
-                      "name": "9735/3"
                     }
                   ]
                 ]
@@ -5411,25 +7514,6 @@
                     }
                   ]
                 ]
-              },
-              {
-                "key": "urn:dktk:code:113:2",
-                "name": "Lymphatische Leukämie: Burkitt-Leukämie",
-                "description": "",
-                "aggregatedValue": [
-                  [
-                    {
-                      "value": "diagnosis",
-                      "name": "C91.8%"
-                    }
-                  ],
-                  [
-                    {
-                      "value": "morphology",
-                      "name": "9826/3 "
-                    }
-                  ]
-                ]
               }
             ]
           },
@@ -5481,6 +7565,10 @@
                     {
                       "value": "morphology",
                       "name": "9671/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9823/3"
                     }
                   ]
                 ]
@@ -5591,6 +7679,14 @@
                     {
                       "value": "morphology",
                       "name": "9719/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9724/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9726/3"
                     }
                   ]
                 ]
@@ -5633,6 +7729,10 @@
                     {
                       "value": "morphology",
                       "name": "9714/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9715/3"
                     }
                   ]
                 ]
@@ -5654,6 +7754,10 @@
                     {
                       "value": "diagnosis",
                       "name": "C83.9"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C85.2"
                     }
                   ],
                   [
@@ -5684,6 +7788,14 @@
                     {
                       "value": "morphology",
                       "name": "9712/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9735/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9738/3"
                     }
                   ]
                 ]
@@ -5708,25 +7820,6 @@
                 ]
               },
               {
-                "key": "urn:dktk:code:134:2",
-                "name": "Non-Hodgkin-Lymphom: Burkitt-Lymphom",
-                "description": "",
-                "aggregatedValue": [
-                  [
-                    {
-                      "value": "diagnosis",
-                      "name": "C83.7"
-                    }
-                  ],
-                  [
-                    {
-                      "value": "morphology",
-                      "name": "9687/3"
-                    }
-                  ]
-                ]
-              },
-              {
                 "key": "urn:dktk:code:136:2",
                 "name": "Non-Hodgkin-Lymphom: Lymphoblastisches Lymphom",
                 "description": "",
@@ -5744,11 +7837,82 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9728/3 "
+                      "name": "9728/3"
                     },
                     {
                       "value": "morphology",
                       "name": "9729/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9811/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9837/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9812/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9813/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9814/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9815/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9816/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9817/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9818/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9819/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:252:2",
+                "name": "Non-Hodgkin-Lymphom o. n. A. oder kombiniert",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C85.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9590/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9591/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9596/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9675/3"
                     }
                   ]
                 ]
@@ -5757,7 +7921,7 @@
           },
           {
             "key": "hämathologische_gruppen",
-            "name": "weitere Hämathologische Gruppen",
+            "name": "Weitere Hämatologische Gruppen",
             "fieldType": "single-select",
             "type": "EQUALS",
             "criteria": [
@@ -5811,36 +7975,6 @@
                 "aggregatedValue": [
                   [
                     {
-                      "value": "diagnosis",
-                      "name": "C96.0"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C96.4"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C96.5"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C96.6"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C96.7"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C96.8"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C96.9"
-                    }
-                  ],
-                  [
-                    {
                       "value": "morphology",
                       "name": "9750/3"
                     },
@@ -5867,6 +8001,18 @@
                     {
                       "value": "morphology",
                       "name": "9759/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9749/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9751/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9754/3"
                     }
                   ]
                 ]
@@ -5884,6 +8030,10 @@
                     {
                       "value": "diagnosis",
                       "name": "D47.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C83.8"
                     }
                   ],
                   [
@@ -5894,10 +8044,6 @@
                     {
                       "value": "morphology",
                       "name": "9761/3"
-                    },
-                    {
-                      "value": "morphology",
-                      "name": "9762/2"
                     },
                     {
                       "value": "morphology",
@@ -5922,6 +8068,118 @@
                     {
                       "value": "morphology",
                       "name": "9769/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9762/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9766/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:267:2",
+                "name": "Blastische plasmazytoide dendritische Zellneoplasie (BPDCN)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C86.4"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C96.7"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C94.7"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C44.5"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9727/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_hema",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:229:2",
+                "name": "Hämatologische Neoplasien gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C81.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C82.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C83.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C84.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C85.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C86.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C88.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C90.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C91.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C92.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C93.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C94.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C95.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C96.%"
                     }
                   ]
                 ]
@@ -5960,6 +8218,10 @@
                     {
                       "value": "morphology",
                       "name": "9260/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9364/3"
                     }
                   ]
                 ]
@@ -6001,6 +8263,42 @@
                     {
                       "value": "diagnosis",
                       "name": "C72.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C17.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C18.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C34.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C38.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C47.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C54.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C61"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C64"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C76.%"
                     }
                   ],
                   [
@@ -6011,6 +8309,10 @@
                     {
                       "value": "morphology",
                       "name": "9473/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9364/3"
                     }
                   ]
                 ]
@@ -6019,13 +8321,13 @@
           },
           {
             "key": "osteosarkom",
-            "name": "Osteosarkom/Chondrsarkom",
+            "name": "Osteosarkom",
             "fieldType": "single-select",
             "type": "EQUALS",
             "criteria": [
               {
                 "key": "urn:dktk:code:143:2",
-                "name": "Osteosarkom/Chondrosarkom",
+                "name": "Osteosarkom",
                 "description": "",
                 "aggregatedValue": [
                   [
@@ -6042,6 +8344,89 @@
                     {
                       "value": "morphology",
                       "name": "9180/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9181/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9182/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9183/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9185/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9187/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9192/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9193/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9194/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9184/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9186/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "chondrosarkom",
+            "name": "Chondrosarkom",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:270:2",
+                "name": "Chondrosarkom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C40.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C41.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9220/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9221/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9242/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9243/3"
                     },
                     {
                       "value": "morphology",
@@ -6110,6 +8495,14 @@
                     {
                       "value": "morphology",
                       "name": "8858/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8851/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8853/3"
                     }
                   ]
                 ]
@@ -6160,6 +8553,10 @@
                     {
                       "value": "morphology",
                       "name": "8840/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9150/3"
                     }
                   ]
                 ]
@@ -6265,6 +8662,10 @@
                     {
                       "value": "morphology",
                       "name": "8711/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8710/3"
                     }
                   ]
                 ]
@@ -6486,11 +8887,11 @@
                     },
                     {
                       "value": "morphology",
-                      "name": "9364/3"
+                      "name": "9581/3"
                     },
                     {
                       "value": "morphology",
-                      "name": "9581/3"
+                      "name": "9045/3"
                     }
                   ]
                 ]
@@ -6524,7 +8925,7 @@
           },
           {
             "key": "undifferentierter_tumor",
-            "name": "Undifferentierter/unklassifizierter Tumor",
+            "name": "Undifferenzierter/unklassifizierter Tumor",
             "fieldType": "single-select",
             "type": "EQUALS",
             "criteria": [
@@ -6553,6 +8954,14 @@
                     {
                       "value": "morphology",
                       "name": "8805/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8800/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8830/3"
                     }
                   ]
                 ]
@@ -6565,57 +8974,6 @@
             "fieldType": "single-select",
             "type": "EQUALS",
             "criteria": [
-              {
-                "key": "urn:dktk:code:151:2",
-                "name": "Gastrointestinales Stromasarkom",
-                "description": "",
-                "aggregatedValue": [
-                  [
-                    {
-                      "value": "diagnosis",
-                      "name": "C15.%"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C16.%"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C17.%"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C18.%"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C19"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C20"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C22.%"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C25.%"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C49.%"
-                    }
-                  ],
-                  [
-                    {
-                      "value": "morphology",
-                      "name": "8936/3"
-                    }
-                  ]
-                ]
-              },
               {
                 "key": "urn:dktk:code:152:2",
                 "name": "Gastrointest. Stromatumor - unsicheren Verhaltens",
@@ -6633,6 +8991,10 @@
                     {
                       "value": "diagnosis",
                       "name": "D21.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "D37.%"
                     }
                   ],
                   [
@@ -6646,14 +9008,43 @@
             ]
           },
           {
-            "key": "gliosarkom",
-            "name": "Gliosarkom",
+            "key": "chordom",
+            "name": "Chordom",
             "fieldType": "single-select",
             "type": "EQUALS",
             "criteria": [
               {
-                "key": "urn:dktk:code:164:2",
-                "name": "Gliosarkom",
+                "key": "urn:dktk:code:199:2",
+                "name": "Chordom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9370/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9371/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9372/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "weitere_knochentumoren",
+            "name": "Weitere Knochentumoren",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:263:2",
+                "name": "Maligner Riesenzelltumor des Knochens/Adamantinom",
                 "description": "",
                 "aggregatedValue": [
                   [
@@ -6664,24 +9055,163 @@
                     {
                       "value": "diagnosis",
                       "name": "C41.%"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C70.%"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C71.%"
-                    },
-                    {
-                      "value": "diagnosis",
-                      "name": "C72.%"
                     }
                   ],
                   [
                     {
                       "value": "morphology",
-                      "name": "9442/3"
+                      "name": "9250/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9261/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "rundzellsarkom",
+            "name": "Undifferenziertes Rundzellsarkom",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:200:2",
+                "name": "Rundzellsarkom mit CIC-, BCOR- oder EWSR1-non-ETS-Veränderung",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9366/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9367/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9368/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "extraskelettales_osteo_chondrosarkom",
+            "name": "Extraskelettales Osteo-/Chondrosarkom",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:201:2",
+                "name": "Extraskelettales Osteo-/Chondrosarkom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C47.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C49.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9180/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9220/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9240/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_sarkome",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:230:2",
+                "name": "Knochen gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C40.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C41.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:231:2",
+                "name": "Weichteile, periphere Nerven und Retroperitoneum gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C46.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C47.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C49.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C48"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C48.0"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C48.8"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:272:2",
+                "name": "Peritoneum gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C48.1"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C48.2"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C45.1"
                     }
                   ]
                 ]
@@ -6859,6 +9389,29 @@
                 ]
               },
               {
+                "key": "urn:dktk:code:173:3",
+                "name": "Neuroblastom Non ZNS",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C74.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C47.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9500/3"
+                    }
+                  ]
+                ]
+              },
+              {
                 "key": "urn:dktk:code:174:2",
                 "name": "Medulloblastom",
                 "description": "",
@@ -6873,6 +9426,18 @@
                     {
                       "value": "morphology",
                       "name": "9470/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9475/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9476/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9477/3"
                     }
                   ]
                 ]
@@ -6895,6 +9460,25 @@
                     }
                   ]
                 ]
+              },
+              {
+                "key": "urn:dktk:code:243:2",
+                "name": "Hypophysenblastom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.1"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8273/3"
+                    }
+                  ]
+                ]
               }
             ]
           }
@@ -6902,8 +9486,8 @@
       },
       {
         "fieldType": "group",
-        "name": "Keimzellentumore",
         "key": "keim",
+        "name": "Keimzellentumore",
         "childCategories": [
           {
             "key": "keimzellentumore_alle_gruppen",
@@ -6949,10 +9533,6 @@
                     {
                       "value": "morphology",
                       "name": "9064/3"
-                    },
-                    {
-                      "value": "morphology",
-                      "name": "9065/3"
                     }
                   ]
                 ]
@@ -7041,6 +9621,1069 @@
                     {
                       "value": "morphology",
                       "name": "9105/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:251:2",
+                "name": "Keimzelltumor mit assoziierter hämatologischer Neoplasie",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C38.1"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9086/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:268:2",
+                "name": "Extragonadaler Keimzelltumor",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C38.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C48.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "9065/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fieldType": "group",
+        "key": "endokrin",
+        "name": "Endokrine Tumore",
+        "childCategories": [
+          {
+            "key": "nebennieren_tumore",
+            "name": "Nebennieren-Tumore",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:192:2",
+                "name": "Nebennierenrindenkarzinom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C74.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8370/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:193:2",
+                "name": "Phäochromozytom/Paragangliom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8680/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8693/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8700/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8681/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8682/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8690/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8691/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8692/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8680/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8681/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8682/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8690/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8691/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8692/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8693/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8700/0"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "schilddruesen_ca",
+            "name": "Schilddrüsen-Ca",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:194:2",
+                "name": "Schilddrüse: papilläres Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C73"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8050/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8260/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8340/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8341/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8344/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8342/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8343/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8350/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:195:2",
+                "name": "Schilddrüse: follikuläres und onkozytäres Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C73"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8290/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8330/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8331/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8332/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8335/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8339/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:196:2",
+                "name": "Schilddrüse: medulläres Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C73"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8345/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8510/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8346/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8347/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:197:2",
+                "name": "Schilddrüse: schlecht differenziertes Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C73"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8337/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:271:2",
+                "name": "Schilddrüse: anaplastisches Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C73"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8020/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8021/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:254:2",
+                "name": "Schilddrüse: seltene Karzinome",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C73"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8070/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8430/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8480/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8588/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:255:2",
+                "name": "Schilddrüse: Tumoren unsicheren Verhaltens",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "D44.0"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8335/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8336/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8348/1"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8349/1"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "nebenschilddruesen_ca",
+            "name": "Nebenschilddrüsen-Ca",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:198:2",
+                "name": "Nebenschilddrüse: Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.0"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8140/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8290/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8322/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8010/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_endokrin",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:232:2",
+                "name": "Schilddrüse gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C73"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:233:2",
+                "name": "Nebenniere gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C74.%"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:234:2",
+                "name": "Weitere endokrine Drüsen gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C75.%"
+                    }
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fieldType": "group",
+        "key": "auge",
+        "name": "Augentumoren",
+        "childCategories": [
+          {
+            "key": "uvea",
+            "name": "Uvea",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:256:2",
+                "name": "Melanom der Uvea",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C69.3"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C69.4"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8720/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8770/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8771/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8772/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8773/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8774/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8780/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "konjunktiva",
+            "name": "Konjunktiva",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:257:2",
+                "name": "Konjunktiva: Karzinome und Melanom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C69.0"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8051/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8070/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8090/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8430/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8720/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8740/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8743/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "traenenwege",
+            "name": "Tränendrüse und Tränenwege",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:258:2",
+                "name": "Tränendrüse und Tränenwege: Karzinome",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C69.5"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8022/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8070/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8120/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8140/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8200/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8290/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8430/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8440/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8450/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8562/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8941/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "orbita",
+            "name": "Orbita",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:259:2",
+                "name": "Orbita: Sarkome",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C69.6"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C69.8"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8810/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8830/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8850/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8852/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8854/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8858/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8890/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8910/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8920/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9120/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9260/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9364/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9540/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "ziliarkoerper",
+            "name": "Ziliarkörper",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:260:2",
+                "name": "Ziliarkörper: Karzinome und Medulloepitheliom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C69.4"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8021/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8022/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8140/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8260/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9501/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "9502/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_auge",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:235:2",
+                "name": "Auge gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C69.%"
+                    }
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fieldType": "group",
+        "key": "organuebergreifend",
+        "name": "Organübergreifende Tumoren",
+        "childCategories": [
+          {
+            "key": "nut_karzinom",
+            "name": "NUT-Karzinom",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:188:2",
+                "name": "NUT-Karzinom",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8023/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fieldType": "group",
+        "key": "cup_metastasen",
+        "name": "CUP und Metastasen",
+        "childCategories": [
+          {
+            "key": "cup_metastasen_entitaeten",
+            "name": "CUP/Metastasen",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:202:2",
+                "name": "CUP/Metastase: Adeno-Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C76.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C77.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C78.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C79.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C80.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8140/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8140/6"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8480/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8480/6"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8490/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8490/6"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:203:2",
+                "name": "CUP/Metastase: Plattenepithel-Ca",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C76.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C77.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C78.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C79.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C80.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8070/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8070/6"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8071/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8072/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8052/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:204:2",
+                "name": "CUP/Metastase: undifferenziert oder o. n. A.",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C76.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C77.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C78.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C79.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C80.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8000/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8000/6"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8010/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8010/6"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8020/3"
+                    },
+                    {
+                      "value": "morphology",
+                      "name": "8002/3"
+                    }
+                  ]
+                ]
+              },
+              {
+                "key": "urn:dktk:code:205:2",
+                "name": "Melanom mit unbekanntem Primärtumor",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C77.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C78.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C79.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C80.%"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "morphology",
+                      "name": "8720/3"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "key": "gesamt_cup_metastasen",
+            "name": "Sammeleinträge je Organ",
+            "fieldType": "single-select",
+            "type": "EQUALS",
+            "criteria": [
+              {
+                "key": "urn:dktk:code:236:2",
+                "name": "CUP/Metastasen gesamt (nur ICD-10)",
+                "description": "",
+                "aggregatedValue": [
+                  [
+                    {
+                      "value": "diagnosis",
+                      "name": "C76.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C77.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C78.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C79.%"
+                    },
+                    {
+                      "value": "diagnosis",
+                      "name": "C80.%"
                     }
                   ]
                 ]
